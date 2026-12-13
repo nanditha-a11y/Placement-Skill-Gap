@@ -1,0 +1,177 @@
+skill_id,canonical_skill,aliases,skill_type,domain_category,mapped_role_count
+SKL001,3D Printing / Prototyping,3D Printing / Prototyping,Technical,Core Engineering,1
+SKL002,A/B Testing,A/B Testing,Technical,Data & AI,1
+SKL003,AWS,Amazon Web Services|EC2|S3,Technical,Software & Cloud,1
+SKL004,Adaptability,Adaptability,Soft,Soft Skill,1
+SKL005,Agile Teamwork,Agile Teamwork,Soft,Soft Skill,1
+SKL006,Agile/Scrum,Agile/Scrum,Technical,Software & Cloud,1
+SKL007,Analog & Digital Electronics,Analog & Digital Electronics,Technical,Electronics & Embedded,1
+SKL008,Analytical Problem Solving,Analytical Problem Solving,Soft,Soft Skill,1
+SKL009,Analytical Thinking,Analytical Thinking,Soft,Soft Skill,5
+SKL010,Attention to Detail,Attention to Detail,Soft,Soft Skill,5
+SKL011,AutoCAD,AutoCAD,Technical,Core Engineering,2
+SKL012,AutoCAD Electrical,AutoCAD Electrical,Technical,Core Engineering,1
+SKL013,BOM Management,BOM Management,Technical,Electronics & Embedded,1
+SKL014,Bash Scripting,Bash Scripting,Technical,Software & Cloud,1
+SKL015,Biomechanics,Biomechanics,Technical,Core Engineering,1
+SKL016,Biomedical Signal Processing,Biomedical Signal Processing,Technical,Core Engineering,1
+SKL017,C++,C++,Technical,Software & Cloud,2
+SKL018,CAD Modeling,CAD Modeling,Technical,Core Engineering,1
+SKL019,CAN Bus,CAN Bus,Technical,Electronics & Embedded,1
+SKL020,CAPA,CAPA,Technical,Core Engineering,1
+SKL021,CATIA / Creo,CATIA / Creo,Technical,Core Engineering,1
+SKL022,CI/CD Pipelines,Continuous Integration|GitHub Actions|Jenkins,Technical,Software & Cloud,1
+SKL023,CSS3,CSS,Technical,Software & Cloud,1
+SKL024,Circuit Protection & Switchgear,Circuit Protection & Switchgear,Technical,Core Engineering,1
+SKL025,Circuit Simulation (SPICE),Circuit Simulation (SPICE),Technical,Electronics & Embedded,1
+SKL026,Clinical Trials Support,Clinical Trials Support,Technical,Core Engineering,1
+SKL027,Collaboration,Collaboration,Soft,Soft Skill,2
+SKL028,Communication,Communication,Soft,Soft Skill,1
+SKL029,Concrete & Material Testing,Concrete & Material Testing,Technical,Core Engineering,1
+SKL030,Construction Site Supervision,Construction Site Supervision,Technical,Core Engineering,1
+SKL031,Continuous Learning,Continuous Learning,Soft,Soft Skill,1
+SKL032,Control Panels,Control Panels,Technical,Core Engineering,1
+SKL033,Critical Thinking,Critical Thinking,Soft,Soft Skill,1
+SKL034,Cross-Disciplinary Communication,Cross-Disciplinary Communication,Soft,Soft Skill,1
+SKL035,Cross-Functional Communication,Cross-Functional Communication,Soft,Soft Skill,1
+SKL036,Cross-Team Collaboration,Cross-Team Collaboration,Soft,Soft Skill,1
+SKL037,Curiosity,Curiosity,Soft,Soft Skill,1
+SKL038,Data Cleaning,Data Cleaning,Technical,Data & AI,1
+SKL039,Data Storytelling,Data Storytelling,Soft,Soft Skill,1
+SKL040,Data Structures & Algorithms,DSA|Algorithms,Technical,Software & Cloud,1
+SKL041,Debugging Tools,Debugging Tools,Technical,Electronics & Embedded,1
+SKL042,Deep Learning,DL|Neural Networks|CNN|RNN,Technical,Data & AI,1
+SKL043,Design Collaboration,Design Collaboration,Soft,Soft Skill,1
+SKL044,Docker,Docker,Technical,Data & AI,3
+SKL045,Documentation,Documentation,Soft,Soft Skill,2
+SKL046,ETAP,ETAP,Technical,Core Engineering,1
+SKL047,ETL,ETL,Technical,Data & AI,1
+SKL048,Electrical Load Calculation,Electrical Load Calculation,Technical,Core Engineering,1
+SKL049,Embedded C,C for Microcontrollers|Firmware C,Technical,Electronics & Embedded,1
+SKL050,Embedded Linux,Embedded Linux,Technical,Electronics & Embedded,1
+SKL051,Empathy & Patient Safety,Empathy & Patient Safety,Soft,Soft Skill,1
+SKL052,Equipment Calibration,Equipment Calibration,Technical,Core Engineering,1
+SKL053,Ethical Integrity,Ethical Integrity,Soft,Soft Skill,1
+SKL054,Excel,Excel,Technical,Data & AI,3
+SKL055,FMEA,FMEA,Technical,Core Engineering,1
+SKL056,FPGA,FPGA,Technical,Electronics & Embedded,1
+SKL057,FastAPI,FastAPI,Technical,Data & AI,2
+SKL058,Feature Engineering,Feature Engineering,Technical,Data & AI,1
+SKL059,Finite Element Analysis (ANSYS),FEA|ANSYS Mechanical,Technical,Core Engineering,1
+SKL060,Firewalls,Firewalls,Technical,Cybersecurity,1
+SKL061,Fluid Mechanics,Fluid Mechanics,Technical,Core Engineering,1
+SKL062,GD&T,Geometric Dimensioning and Tolerancing,Technical,Core Engineering,2
+SKL063,Git,Git,Technical,Data & AI,7
+SKL064,HTML5,HTML,Technical,Software & Cloud,1
+SKL065,Hardware-Software Debugging,Hardware-Software Debugging,Soft,Soft Skill,1
+SKL066,Heat Exchanger Design,Heat Exchanger Design,Technical,Core Engineering,1
+SKL067,Hugging Face Transformers,Hugging Face Transformers,Technical,Data & AI,1
+SKL068,Hypothesis Testing,Hypothesis Testing,Technical,Data & AI,1
+SKL069,IEC/NEC Standards,IEC/NEC Standards,Technical,Core Engineering,1
+SKL070,IS Codes,IS Codes,Technical,Core Engineering,1
+SKL071,ISO 13485 / Regulatory Compliance,ISO 13485 / Regulatory Compliance,Technical,Core Engineering,1
+SKL072,Incident Response,Incident Response,Technical,Cybersecurity,1
+SKL073,Incident Response Calmness,Incident Response Calmness,Soft,Soft Skill,1
+SKL074,Inspection & Metrology,Inspection & Metrology,Technical,Core Engineering,1
+SKL075,IoT Protocols (MQTT),IoT Protocols (MQTT),Technical,Electronics & Embedded,1
+SKL076,Java,Java,Technical,Software & Cloud,2
+SKL077,JavaScript,JS|ES6|ECMAScript,Technical,Software & Cloud,1
+SKL078,KiCad / Altium,KiCad / Altium,Technical,Electronics & Embedded,1
+SKL079,Kubernetes,Kubernetes,Technical,Software & Cloud,1
+SKL080,LabVIEW,LabVIEW,Technical,Core Engineering,1
+SKL081,Linux,Linux,Technical,Software & Cloud,3
+SKL082,MATLAB,MATLAB,Technical,Electronics & Embedded,4
+SKL083,MATLAB/Simulink,MATLAB/Simulink,Technical,Core Engineering,1
+SKL084,MS Project,MS Project,Technical,Core Engineering,1
+SKL085,Machine Learning,ML|Predictive Modeling|Supervised Learning,Technical,Data & AI,2
+SKL086,Manufacturing Processes (DFM),Manufacturing Processes (DFM),Technical,Core Engineering,1
+SKL087,Mass & Energy Balance,Mass & Energy Balance,Technical,Core Engineering,1
+SKL088,Matplotlib,Matplotlib,Technical,Data & AI,1
+SKL089,Medical Instrumentation,Medical Instrumentation,Technical,Core Engineering,1
+SKL090,Microcontrollers (ARM/STM32),Microcontrollers (ARM/STM32),Technical,Electronics & Embedded,1
+SKL091,Microsoft Azure,Microsoft Azure,Technical,Software & Cloud,1
+SKL092,Minitab,Minitab,Technical,Core Engineering,1
+SKL093,NLP,Natural Language Processing|Text Mining,Technical,Data & AI,1
+SKL094,Network Security,Network Security,Technical,Cybersecurity,1
+SKL095,Networking Fundamentals,Networking Fundamentals,Technical,Software & Cloud,1
+SKL096,Next.js,Next.js,Technical,Software & Cloud,1
+SKL097,Nmap,Nmap,Technical,Cybersecurity,1
+SKL098,Node.js,Node.js,Technical,Software & Cloud,1
+SKL099,NumPy,NumPy,Technical,Data & AI,1
+SKL100,OWASP Top 10,OWASP Top 10,Technical,Cybersecurity,1
+SKL101,Object-Oriented Programming,OOP|OOPS,Technical,Software & Cloud,1
+SKL102,Oscilloscope & Multimeter,Oscilloscope & Multimeter,Technical,Electronics & Embedded,1
+SKL103,Ownership,Ownership,Soft,Soft Skill,1
+SKL104,P&ID Interpretation,P&ID Interpretation,Technical,Core Engineering,1
+SKL105,PCB Design,Printed Circuit Board|Schematic Layout,Technical,Electronics & Embedded,1
+SKL106,PLC & SCADA,PLC & SCADA,Technical,Core Engineering,1
+SKL107,Pandas,Pandas,Technical,Data & AI,2
+SKL108,PostgreSQL,PostgreSQL,Technical,Data & AI,2
+SKL109,Power BI,Power BI,Technical,Data & AI,1
+SKL110,Power Systems,Power Systems,Technical,Core Engineering,1
+SKL111,Precision,Precision,Soft,Soft Skill,2
+SKL112,Problem Solving,Problem Solving,Soft,Soft Skill,6
+SKL113,Process Discipline,Process Discipline,Soft,Soft Skill,1
+SKL114,Process Safety (HAZOP),Process Safety (HAZOP),Technical,Core Engineering,1
+SKL115,Process Simulation (Aspen HYSYS),Process Simulation (Aspen HYSYS),Technical,Core Engineering,1
+SKL116,Project Coordination,Project Coordination,Soft,Soft Skill,1
+SKL117,PyTorch,PyTorch,Technical,Data & AI,1
+SKL118,Python,Python 3|Py,Technical,Data & AI,8
+SKL119,Quality Management Systems (ISO 9001),Quality Management Systems (ISO 9001),Technical,Core Engineering,1
+SKL120,Quantity Surveying & Estimation,Quantity Surveying & Estimation,Technical,Core Engineering,1
+SKL121,REST APIs,REST APIs,Technical,Software & Cloud,3
+SKL122,RTOS,RTOS,Technical,Electronics & Embedded,1
+SKL123,React,React,Technical,Software & Cloud,1
+SKL124,Redis,Redis,Technical,Software & Cloud,1
+SKL125,Redux,Redux,Technical,Software & Cloud,1
+SKL126,Report Writing,Report Writing,Soft,Soft Skill,1
+SKL127,Research Mindset,Research Mindset,Soft,Soft Skill,1
+SKL128,Responsive Design,Responsive Design,Technical,Software & Cloud,1
+SKL129,Revit BIM,Revit BIM,Technical,Core Engineering,1
+SKL130,Root Cause Analysis (5-Why / Fishbone),Root Cause Analysis (5-Why / Fishbone),Technical,Core Engineering,1
+SKL131,SIEM,SIEM,Technical,Cybersecurity,1
+SKL132,SQL,Structured Query Language|MySQL|PostgreSQL|T-SQL,Technical,Data & AI,4
+SKL133,STAAD.Pro,STAAD.Pro,Technical,Core Engineering,1
+SKL134,Safety Compliance,Safety Compliance,Soft,Soft Skill,1
+SKL135,Safety Consciousness,Safety Consciousness,Soft,Soft Skill,1
+SKL136,Safety First Mindset,Safety First Mindset,Soft,Soft Skill,1
+SKL137,Scikit-Learn,Scikit-Learn,Technical,Data & AI,1
+SKL138,Seaborn,Seaborn,Technical,Data & AI,1
+SKL139,Sheet Metal Design,Sheet Metal Design,Technical,Core Engineering,1
+SKL140,Signal Integrity,Signal Integrity,Technical,Electronics & Embedded,1
+SKL141,Site Leadership,Site Leadership,Soft,Soft Skill,1
+SKL142,Six Sigma,Six Sigma,Technical,Core Engineering,1
+SKL143,Six Sigma / Lean,Six Sigma / Lean,Technical,Core Engineering,1
+SKL144,SolidWorks,SolidWorks,Technical,Core Engineering,1
+SKL145,Spatial Visualization,Spatial Visualization,Soft,Soft Skill,1
+SKL146,Spring Boot,Spring Boot,Technical,Software & Cloud,1
+SKL147,Stakeholder Communication,Stakeholder Communication,Soft,Soft Skill,1
+SKL148,Statistical Process Control (SPC),SPC|Control Charts,Technical,Core Engineering,1
+SKL149,Statistics,Statistics,Technical,Data & AI,2
+SKL150,Strength of Materials,Strength of Materials,Technical,Core Engineering,1
+SKL151,Structural Analysis,Structural Analysis,Technical,Core Engineering,1
+SKL152,Surveying (Total Station),Surveying (Total Station),Technical,Core Engineering,1
+SKL153,System Thinking,System Thinking,Soft,Soft Skill,1
+SKL154,TCP/IP,TCP/IP,Technical,Cybersecurity,1
+SKL155,Tableau,Tableau,Technical,Data & AI,1
+SKL156,Tailwind CSS,Tailwind CSS,Technical,Software & Cloud,1
+SKL157,Team Collaboration,Team Collaboration,Soft,Soft Skill,2
+SKL158,Teamwork,Teamwork,Soft,Soft Skill,2
+SKL159,Technical Communication,Technical Communication,Soft,Soft Skill,1
+SKL160,Technical Documentation,Technical Documentation,Soft,Soft Skill,3
+SKL161,Technical Reporting,Technical Reporting,Soft,Soft Skill,1
+SKL162,TensorFlow,TensorFlow,Technical,Data & AI,1
+SKL163,Terraform,Terraform,Technical,Software & Cloud,1
+SKL164,Thermodynamics,Thermodynamics,Technical,Core Engineering,1
+SKL165,Time Management,Time Management,Soft,Soft Skill,2
+SKL166,Transformers,Transformers,Technical,Core Engineering,1
+SKL167,TypeScript,TS,Technical,Software & Cloud,1
+SKL168,UART/SPI/I2C,UART/SPI/I2C,Technical,Electronics & Embedded,1
+SKL169,UI/UX Empathy,UI/UX Empathy,Soft,Soft Skill,1
+SKL170,Unit Testing,Unit Testing,Technical,Software & Cloud,1
+SKL171,Vector Databases,Vector Databases,Technical,Data & AI,1
+SKL172,Vendor Coordination,Vendor Coordination,Soft,Soft Skill,1
+SKL173,Verilog / VHDL,Verilog / VHDL,Technical,Electronics & Embedded,1
+SKL174,Vigilance,Vigilance,Soft,Soft Skill,1
+SKL175,Vulnerability Assessment,Vulnerability Assessment,Technical,Cybersecurity,1
+SKL176,Wireshark,Wireshark,Technical,Cybersecurity,1

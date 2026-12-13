@@ -1,0 +1,289 @@
+[
+  {
+    "file_name": "sample_strong_backend_dev.docx",
+    "candidate_name": "Priya Nair",
+    "target_job_title": "Backend Developer",
+    "domain_cluster": "Software & Cloud",
+    "min_projects_required": 2,
+    "must_have_score_100": 100.0,
+    "preferred_score_100": 80.0,
+    "must_have_breakdown": [
+      {
+        "required_skill": "Python",
+        "closest_resume_skill": "Python",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "Java",
+        "closest_resume_skill": "Java",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "SQL",
+        "closest_resume_skill": "SQL",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "REST APIs",
+        "closest_resume_skill": "REST APIs",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "PostgreSQL",
+        "closest_resume_skill": "PostgreSQL",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "Git",
+        "closest_resume_skill": "Git",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      }
+    ],
+    "preferred_breakdown": [
+      {
+        "required_skill": "FastAPI",
+        "closest_resume_skill": "REST APIs",
+        "cosine_similarity": 0.6467,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "Spring Boot",
+        "closest_resume_skill": "Spring Boot",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "Node.js",
+        "closest_resume_skill": "Python",
+        "cosine_similarity": 0.6713,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "Docker",
+        "closest_resume_skill": "Docker",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "Redis",
+        "closest_resume_skill": "Redis",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      }
+    ],
+    "missing_must_have": [],
+    "partial_must_have": [],
+    "missing_preferred": []
+  },
+  {
+    "file_name": "sample_strong_data_analyst.pdf",
+    "candidate_name": "Aarav Sharma",
+    "target_job_title": "Data Analyst",
+    "domain_cluster": "Data & AI",
+    "min_projects_required": 2,
+    "must_have_score_100": 50.0,
+    "preferred_score_100": 50.0,
+    "must_have_breakdown": [
+      {
+        "required_skill": "SQL",
+        "closest_resume_skill": "SQL",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "Python",
+        "closest_resume_skill": "Python",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "Excel",
+        "closest_resume_skill": "SQL",
+        "cosine_similarity": 0.6186,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "Power BI",
+        "closest_resume_skill": "ETL",
+        "cosine_similarity": 0.586,
+        "status": "Missing",
+        "weight": 0.0
+      },
+      {
+        "required_skill": "Data Cleaning",
+        "closest_resume_skill": "Machine Learning",
+        "cosine_similarity": 0.6534,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "Statistics",
+        "closest_resume_skill": "SQL",
+        "cosine_similarity": 0.5905,
+        "status": "Missing",
+        "weight": 0.0
+      }
+    ],
+    "preferred_breakdown": [
+      {
+        "required_skill": "Tableau",
+        "closest_resume_skill": "SQL",
+        "cosine_similarity": 0.584,
+        "status": "Missing",
+        "weight": 0.0
+      },
+      {
+        "required_skill": "Pandas",
+        "closest_resume_skill": "Pandas",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "A/B Testing",
+        "closest_resume_skill": "SQL",
+        "cosine_similarity": 0.5643,
+        "status": "Missing",
+        "weight": 0.0
+      },
+      {
+        "required_skill": "ETL",
+        "closest_resume_skill": "ETL",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "PostgreSQL",
+        "closest_resume_skill": "SQL",
+        "cosine_similarity": 0.8079,
+        "status": "Partially Matched",
+        "weight": 0.5
+      }
+    ],
+    "missing_must_have": [
+      "Power BI",
+      "Statistics"
+    ],
+    "partial_must_have": [
+      "Excel (~SQL: 0.6186)",
+      "Data Cleaning (~Machine Learning: 0.6534)"
+    ],
+    "missing_preferred": [
+      "Tableau",
+      "A/B Testing"
+    ]
+  },
+  {
+    "file_name": "sample_weak_mechanical.pdf",
+    "candidate_name": "Rohan Verma",
+    "target_job_title": "Mechanical Design Engineer",
+    "domain_cluster": "Core Engineering",
+    "min_projects_required": 2,
+    "must_have_score_100": 70.0,
+    "preferred_score_100": 50.0,
+    "must_have_breakdown": [
+      {
+        "required_skill": "SolidWorks",
+        "closest_resume_skill": "SolidWorks",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "AutoCAD",
+        "closest_resume_skill": "AutoCAD",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "GD&T",
+        "closest_resume_skill": "GD&T",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      },
+      {
+        "required_skill": "Finite Element Analysis (ANSYS)",
+        "closest_resume_skill": "CAD Modeling",
+        "cosine_similarity": 0.6858,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "Strength of Materials",
+        "closest_resume_skill": "MATLAB",
+        "cosine_similarity": 0.5753,
+        "status": "Missing",
+        "weight": 0.0
+      }
+    ],
+    "preferred_breakdown": [
+      {
+        "required_skill": "CATIA / Creo",
+        "closest_resume_skill": "AutoCAD",
+        "cosine_similarity": 0.4888,
+        "status": "Missing",
+        "weight": 0.0
+      },
+      {
+        "required_skill": "Manufacturing Processes (DFM)",
+        "closest_resume_skill": "SolidWorks",
+        "cosine_similarity": 0.6408,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "3D Printing / Prototyping",
+        "closest_resume_skill": "CAD Modeling",
+        "cosine_similarity": 0.6986,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "Sheet Metal Design",
+        "closest_resume_skill": "AutoCAD",
+        "cosine_similarity": 0.6991,
+        "status": "Partially Matched",
+        "weight": 0.5
+      },
+      {
+        "required_skill": "MATLAB",
+        "closest_resume_skill": "MATLAB",
+        "cosine_similarity": 1.0,
+        "status": "Matched",
+        "weight": 1.0
+      }
+    ],
+    "missing_must_have": [
+      "Strength of Materials"
+    ],
+    "partial_must_have": [
+      "Finite Element Analysis (ANSYS) (~CAD Modeling: 0.6858)"
+    ],
+    "missing_preferred": [
+      "CATIA / Creo"
+    ]
+  }
+]

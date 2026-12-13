@@ -1,0 +1,4 @@
+file_name,candidate_name,degree_branch,cgpa,tech_skill_count,technical_skills,soft_skills,projects_count,extraction_pipeline
+sample_strong_backend_dev.docx,Priya Nair,B.E. in Information Science,8.45,10,Docker; Git; Java; Linux; PostgreSQL; Python; REST APIs; Redis; SQL; Spring Boot,,2,spaCy + RapidFuzz + Gemini (gemini-3.8-flash)
+sample_strong_data_analyst.pdf,Aarav Sharma,B.Tech in Computer Science & Engineering,8.72,12,AWS; C++; Docker; ETL; Git; Machine Learning; Pandas; PyTorch; Python; REST APIs; SQL; Scikit-Learn,,1,spaCy + RapidFuzz + Gemini (gemini-3.8-flash)
+sample_weak_mechanical.pdf,Rohan Verma,B.E. Mechanical Enginering,7.1,5,AutoCAD; CAD Modeling; GD&T; MATLAB; SolidWorks,Report Writing,1,spaCy + RapidFuzz + Gemini (gemini-3.8-flash)

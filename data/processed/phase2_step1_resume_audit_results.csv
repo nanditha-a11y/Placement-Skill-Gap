@@ -1,0 +1,4 @@
+file_name,extraction_method,page_count,section_score_35,missing_sections,quantified_bullets,quant_score_30,misspelled_count,misspelled_words,spelling_score_20,page_score_15,resume_quality_score_100,weighted_readiness_pts_15,audit_recommendations
+sample_strong_backend_dev.docx,python-docx,1,35.0,None,2,20.0,0,None,20.0,15.0,90.0,13.5,Add 1 more quantified impact bullets (Action Verb + Metric)
+sample_strong_data_analyst.pdf,PyMuPDF (Native PDF),1,35.0,None,3,30.0,1,aarav,18.0,15.0,98.0,14.7,Fix spelling issues: aarav
+sample_weak_mechanical.pdf,PyMuPDF (Native PDF),1,26.25,Experience,0,0.0,0,None,20.0,15.0,61.25,9.19,Add missing sections: Experience | Add 3 more quantified impact bullets (Action Verb + Metric)

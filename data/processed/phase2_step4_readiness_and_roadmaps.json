@@ -1,0 +1,361 @@
+[
+  {
+    "file_name": "sample_strong_backend_dev.docx",
+    "candidate_name": "Priya Nair",
+    "target_job_title": "Backend Developer",
+    "domain_cluster": "Software & Cloud",
+    "readiness_score": 90.18,
+    "readiness_tier": "Placement Ready (>=75)",
+    "delta_vs_batch_mean": 35.95,
+    "component_breakdown": {
+      "must_have_50": 50.0,
+      "preferred_20": 16.0,
+      "project_relevance_15": 10.68,
+      "resume_quality_15": 13.5
+    },
+    "shap_component_attribution": [
+      {
+        "feature": "Must-Have Skills (50%)",
+        "raw_score_100": 100.0,
+        "earned_pts": 50.0,
+        "max_pts": 50.0,
+        "shap_deduction_pts": 0.0
+      },
+      {
+        "feature": "Preferred Skills (20%)",
+        "raw_score_100": 80.0,
+        "earned_pts": 16.0,
+        "max_pts": 20.0,
+        "shap_deduction_pts": -4.0
+      },
+      {
+        "feature": "Project Relevance (15%)",
+        "raw_score_100": 71.19,
+        "earned_pts": 10.68,
+        "max_pts": 15.0,
+        "shap_deduction_pts": -4.32
+      },
+      {
+        "feature": "Resume Quality (15%)",
+        "raw_score_100": 90.0,
+        "earned_pts": 13.5,
+        "max_pts": 15.0,
+        "shap_deduction_pts": -1.5
+      }
+    ],
+    "top_shap_skill_deductions": [
+      {
+        "skill": "FastAPI",
+        "tier": "Preferred",
+        "status": "Partially Matched",
+        "point_impact": -2.0,
+        "reason": "Partial match with REST APIs (sim=0.6467)"
+      },
+      {
+        "skill": "Node.js",
+        "tier": "Preferred",
+        "status": "Partially Matched",
+        "point_impact": -2.0,
+        "reason": "Partial match with Python (sim=0.6713)"
+      }
+    ],
+    "actionable_roadmap": [
+      {
+        "timeline": "Weeks 1\u20133",
+        "priority_rank": "P3 (Preferred - Partially Matched)",
+        "target_skill": "FastAPI",
+        "estimated_readiness_gain": "+2.00 pts",
+        "recommended_resource": "Applied FastAPI for Engineering Graduates (Coursera / DeepLearning.AI)",
+        "deliverable_project": "Build and deploy an end-to-end Backend Developer module using FastAPI"
+      },
+      {
+        "timeline": "Weeks 4\u20136",
+        "priority_rank": "P3 (Preferred - Partially Matched)",
+        "target_skill": "Node.js",
+        "estimated_readiness_gain": "+2.00 pts",
+        "recommended_resource": "Applied Node.js for Engineering Graduates (freeCodeCamp / Udemy / AWS Skill Builder)",
+        "deliverable_project": "Build and deploy an end-to-end Backend Developer module using Node.js"
+      },
+      {
+        "timeline": "Week 7",
+        "priority_rank": "P4 (Resume & Portfolio Polish)",
+        "target_skill": "Resume Quantification & ATS Alignment",
+        "estimated_readiness_gain": "+1.50 pts",
+        "recommended_resource": "Add 1 more quantified impact bullets (Action Verb + Metric)",
+        "deliverable_project": "Update resume with quantified impact metrics and GitHub links for newly built projects."
+      }
+    ]
+  },
+  {
+    "file_name": "sample_strong_data_analyst.pdf",
+    "candidate_name": "Aarav Sharma",
+    "target_job_title": "Data Analyst",
+    "domain_cluster": "Data & AI",
+    "readiness_score": 54.92,
+    "readiness_tier": "High Skill Gap (<55)",
+    "delta_vs_batch_mean": 0.69,
+    "component_breakdown": {
+      "must_have_50": 25.0,
+      "preferred_20": 10.0,
+      "project_relevance_15": 5.22,
+      "resume_quality_15": 14.7
+    },
+    "shap_component_attribution": [
+      {
+        "feature": "Must-Have Skills (50%)",
+        "raw_score_100": 50.0,
+        "earned_pts": 25.0,
+        "max_pts": 50.0,
+        "shap_deduction_pts": -25.0
+      },
+      {
+        "feature": "Preferred Skills (20%)",
+        "raw_score_100": 50.0,
+        "earned_pts": 10.0,
+        "max_pts": 20.0,
+        "shap_deduction_pts": -10.0
+      },
+      {
+        "feature": "Project Relevance (15%)",
+        "raw_score_100": 34.77,
+        "earned_pts": 5.22,
+        "max_pts": 15.0,
+        "shap_deduction_pts": -9.78
+      },
+      {
+        "feature": "Resume Quality (15%)",
+        "raw_score_100": 98.0,
+        "earned_pts": 14.7,
+        "max_pts": 15.0,
+        "shap_deduction_pts": -0.3
+      }
+    ],
+    "top_shap_skill_deductions": [
+      {
+        "skill": "Power BI",
+        "tier": "Must-Have",
+        "status": "Missing",
+        "point_impact": -8.33,
+        "reason": "Not detected in resume"
+      },
+      {
+        "skill": "Statistics",
+        "tier": "Must-Have",
+        "status": "Missing",
+        "point_impact": -8.33,
+        "reason": "Not detected in resume"
+      },
+      {
+        "skill": "Excel",
+        "tier": "Must-Have",
+        "status": "Partially Matched",
+        "point_impact": -4.17,
+        "reason": "Partial match with SQL (sim=0.6186)"
+      },
+      {
+        "skill": "Data Cleaning",
+        "tier": "Must-Have",
+        "status": "Partially Matched",
+        "point_impact": -4.17,
+        "reason": "Partial match with Machine Learning (sim=0.6534)"
+      },
+      {
+        "skill": "Tableau",
+        "tier": "Preferred",
+        "status": "Missing",
+        "point_impact": -4.0,
+        "reason": "Not detected in resume"
+      }
+    ],
+    "actionable_roadmap": [
+      {
+        "timeline": "Weeks 1\u20133",
+        "priority_rank": "P1 (Must-Have - Missing)",
+        "target_skill": "Power BI",
+        "estimated_readiness_gain": "+8.33 pts",
+        "recommended_resource": "Applied Power BI for Engineering Graduates (Coursera / DeepLearning.AI)",
+        "deliverable_project": "Build and deploy an end-to-end Data Analyst module using Power BI"
+      },
+      {
+        "timeline": "Weeks 4\u20136",
+        "priority_rank": "P1 (Must-Have - Missing)",
+        "target_skill": "Statistics",
+        "estimated_readiness_gain": "+8.33 pts",
+        "recommended_resource": "Applied Statistics for Engineering Graduates (Coursera / DeepLearning.AI)",
+        "deliverable_project": "Build and deploy an end-to-end Data Analyst module using Statistics"
+      },
+      {
+        "timeline": "Weeks 7\u20138",
+        "priority_rank": "P2 (Must-Have - Partially Matched)",
+        "target_skill": "Excel",
+        "estimated_readiness_gain": "+4.17 pts",
+        "recommended_resource": "Applied Excel for Engineering Graduates (Coursera / DeepLearning.AI)",
+        "deliverable_project": "Build and deploy an end-to-end Data Analyst module using Excel"
+      },
+      {
+        "timeline": "Week 8",
+        "priority_rank": "P2 (Must-Have - Partially Matched)",
+        "target_skill": "Data Cleaning",
+        "estimated_readiness_gain": "+4.17 pts",
+        "recommended_resource": "Applied Data Cleaning for Engineering Graduates (Coursera / DeepLearning.AI)",
+        "deliverable_project": "Build and deploy an end-to-end Data Analyst module using Data Cleaning"
+      },
+      {
+        "timeline": "Week 8",
+        "priority_rank": "P3 (Preferred - Missing)",
+        "target_skill": "Tableau",
+        "estimated_readiness_gain": "+4.00 pts",
+        "recommended_resource": "Applied Tableau for Engineering Graduates (Coursera / DeepLearning.AI)",
+        "deliverable_project": "Build and deploy an end-to-end Data Analyst module using Tableau"
+      },
+      {
+        "timeline": "Week 8",
+        "priority_rank": "P3 (Preferred - Missing)",
+        "target_skill": "A/B Testing",
+        "estimated_readiness_gain": "+4.00 pts",
+        "recommended_resource": "Applied A/B Testing for Engineering Graduates (Coursera / DeepLearning.AI)",
+        "deliverable_project": "Build and deploy an end-to-end Data Analyst module using A/B Testing"
+      }
+    ]
+  },
+  {
+    "file_name": "sample_weak_mechanical.pdf",
+    "candidate_name": "Rohan Verma",
+    "target_job_title": "Mechanical Design Engineer",
+    "domain_cluster": "Core Engineering",
+    "readiness_score": 60.53,
+    "readiness_tier": "Moderate Gap (55-74)",
+    "delta_vs_batch_mean": 6.3,
+    "component_breakdown": {
+      "must_have_50": 35.0,
+      "preferred_20": 10.0,
+      "project_relevance_15": 6.34,
+      "resume_quality_15": 9.19
+    },
+    "shap_component_attribution": [
+      {
+        "feature": "Must-Have Skills (50%)",
+        "raw_score_100": 70.0,
+        "earned_pts": 35.0,
+        "max_pts": 50.0,
+        "shap_deduction_pts": -15.0
+      },
+      {
+        "feature": "Preferred Skills (20%)",
+        "raw_score_100": 50.0,
+        "earned_pts": 10.0,
+        "max_pts": 20.0,
+        "shap_deduction_pts": -10.0
+      },
+      {
+        "feature": "Project Relevance (15%)",
+        "raw_score_100": 42.29,
+        "earned_pts": 6.34,
+        "max_pts": 15.0,
+        "shap_deduction_pts": -8.66
+      },
+      {
+        "feature": "Resume Quality (15%)",
+        "raw_score_100": 61.25,
+        "earned_pts": 9.19,
+        "max_pts": 15.0,
+        "shap_deduction_pts": -5.81
+      }
+    ],
+    "top_shap_skill_deductions": [
+      {
+        "skill": "Strength of Materials",
+        "tier": "Must-Have",
+        "status": "Missing",
+        "point_impact": -10.0,
+        "reason": "Not detected in resume"
+      },
+      {
+        "skill": "Finite Element Analysis (ANSYS)",
+        "tier": "Must-Have",
+        "status": "Partially Matched",
+        "point_impact": -5.0,
+        "reason": "Partial match with CAD Modeling (sim=0.6858)"
+      },
+      {
+        "skill": "CATIA / Creo",
+        "tier": "Preferred",
+        "status": "Missing",
+        "point_impact": -4.0,
+        "reason": "Not detected in resume"
+      },
+      {
+        "skill": "Manufacturing Processes (DFM)",
+        "tier": "Preferred",
+        "status": "Partially Matched",
+        "point_impact": -2.0,
+        "reason": "Partial match with SolidWorks (sim=0.6408)"
+      },
+      {
+        "skill": "3D Printing / Prototyping",
+        "tier": "Preferred",
+        "status": "Partially Matched",
+        "point_impact": -2.0,
+        "reason": "Partial match with CAD Modeling (sim=0.6986)"
+      }
+    ],
+    "actionable_roadmap": [
+      {
+        "timeline": "Weeks 1\u20133",
+        "priority_rank": "P1 (Must-Have - Missing)",
+        "target_skill": "Strength of Materials",
+        "estimated_readiness_gain": "+10.00 pts",
+        "recommended_resource": "Applied Strength of Materials for Engineering Graduates (NPTEL / Coursera / Autodesk Academy)",
+        "deliverable_project": "Build and deploy an end-to-end Mechanical Design Engineer module using Strength of Materials"
+      },
+      {
+        "timeline": "Weeks 4\u20136",
+        "priority_rank": "P2 (Must-Have - Partially Matched)",
+        "target_skill": "Finite Element Analysis (ANSYS)",
+        "estimated_readiness_gain": "+5.00 pts",
+        "recommended_resource": "Applied Finite Element Analysis (ANSYS) for Engineering Graduates (NPTEL / Coursera / Autodesk Academy)",
+        "deliverable_project": "Build and deploy an end-to-end Mechanical Design Engineer module using Finite Element Analysis (ANSYS)"
+      },
+      {
+        "timeline": "Weeks 7\u20138",
+        "priority_rank": "P3 (Preferred - Missing)",
+        "target_skill": "CATIA / Creo",
+        "estimated_readiness_gain": "+4.00 pts",
+        "recommended_resource": "Applied CATIA / Creo for Engineering Graduates (NPTEL / Coursera / Autodesk Academy)",
+        "deliverable_project": "Build and deploy an end-to-end Mechanical Design Engineer module using CATIA / Creo"
+      },
+      {
+        "timeline": "Week 8",
+        "priority_rank": "P3 (Preferred - Partially Matched)",
+        "target_skill": "Manufacturing Processes (DFM)",
+        "estimated_readiness_gain": "+2.00 pts",
+        "recommended_resource": "Applied Manufacturing Processes (DFM) for Engineering Graduates (NPTEL / Coursera / Autodesk Academy)",
+        "deliverable_project": "Build and deploy an end-to-end Mechanical Design Engineer module using Manufacturing Processes (DFM)"
+      },
+      {
+        "timeline": "Week 8",
+        "priority_rank": "P3 (Preferred - Partially Matched)",
+        "target_skill": "3D Printing / Prototyping",
+        "estimated_readiness_gain": "+2.00 pts",
+        "recommended_resource": "Applied 3D Printing / Prototyping for Engineering Graduates (NPTEL / Coursera / Autodesk Academy)",
+        "deliverable_project": "Build and deploy an end-to-end Mechanical Design Engineer module using 3D Printing / Prototyping"
+      },
+      {
+        "timeline": "Week 8",
+        "priority_rank": "P3 (Preferred - Partially Matched)",
+        "target_skill": "Sheet Metal Design",
+        "estimated_readiness_gain": "+2.00 pts",
+        "recommended_resource": "Applied Sheet Metal Design for Engineering Graduates (NPTEL / Coursera / Autodesk Academy)",
+        "deliverable_project": "Build and deploy an end-to-end Mechanical Design Engineer module using Sheet Metal Design"
+      },
+      {
+        "timeline": "Week 8",
+        "priority_rank": "P4 (Resume & Portfolio Polish)",
+        "target_skill": "Resume Quantification & ATS Alignment",
+        "estimated_readiness_gain": "+5.81 pts",
+        "recommended_resource": "Add missing sections: Experience | Add 3 more quantified impact bullets (Action Verb + Metric)",
+        "deliverable_project": "Update resume with quantified impact metrics and GitHub links for newly built projects."
+      }
+    ]
+  }
+]

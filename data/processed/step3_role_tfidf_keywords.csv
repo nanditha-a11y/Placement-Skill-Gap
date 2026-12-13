@@ -1,0 +1,161 @@
+job_title,tfidf_rank,term,tfidf_score
+AI/ML Engineer - Trainee,1,pytorch,0.3401
+AI/ML Engineer - Trainee,2,learning,0.299
+AI/ML Engineer - Trainee,3,deep,0.2354
+AI/ML Engineer - Trainee,4,deep learning,0.2354
+AI/ML Engineer - Trainee,5,tensorflow,0.218
+AI/ML Engineer - Trainee,6,nlp,0.218
+AI/ML Engineer - Trainee,7,face,0.2006
+AI/ML Engineer - Trainee,8,face transformers,0.2006
+AI/ML Engineer - Trainee,9,hugging,0.2006
+AI/ML Engineer - Trainee,10,hugging face,0.2006
+Backend Developer,1,node.js,0.2771
+Backend Developer,2,java,0.2703
+Backend Developer,3,postgresql,0.2703
+Backend Developer,4,spring boot,0.266
+Backend Developer,5,spring,0.266
+Backend Developer,6,redis,0.266
+Backend Developer,7,boot,0.266
+Backend Developer,8,fastapi,0.251
+Backend Developer,9,docker,0.2159
+Backend Developer,10,sql,0.2041
+Biomedical Engineer - Graduate,1,biomedical,0.371
+Biomedical Engineer - Graduate,2,processing,0.2226
+Biomedical Engineer - Graduate,3,biomedical signal,0.2226
+Biomedical Engineer - Graduate,4,signal processing,0.2226
+Biomedical Engineer - Graduate,5,calibration,0.2152
+Biomedical Engineer - Graduate,6,equipment,0.2152
+Biomedical Engineer - Graduate,7,equipment calibration,0.2152
+Biomedical Engineer - Graduate,8,instrumentation,0.2078
+Biomedical Engineer - Graduate,9,medical,0.2078
+Biomedical Engineer - Graduate,10,regulatory,0.2078
+Chemical Process Engineer - Trainee,1,process,0.4488
+Chemical Process Engineer - Trainee,2,safety,0.2585
+Chemical Process Engineer - Trainee,3,thermodynamics,0.2075
+Chemical Process Engineer - Trainee,4,energy,0.2075
+Chemical Process Engineer - Trainee,5,mass,0.2075
+Chemical Process Engineer - Trainee,6,mass energy,0.2075
+Chemical Process Engineer - Trainee,7,heat,0.2004
+Chemical Process Engineer - Trainee,8,heat exchanger,0.2004
+Chemical Process Engineer - Trainee,9,id,0.2004
+Chemical Process Engineer - Trainee,10,exchanger,0.2004
+Civil Site Engineer - Graduate,1,site,0.3382
+Civil Site Engineer - Graduate,2,surveying,0.3075
+Civil Site Engineer - Graduate,3,supervision,0.2229
+Civil Site Engineer - Graduate,4,bim,0.2229
+Civil Site Engineer - Graduate,5,construction,0.2229
+Civil Site Engineer - Graduate,6,revit,0.2229
+Civil Site Engineer - Graduate,7,revit bim,0.2229
+Civil Site Engineer - Graduate,8,concrete,0.2152
+Civil Site Engineer - Graduate,9,ms project,0.2075
+Civil Site Engineer - Graduate,10,staad.pro,0.2075
+Cloud Engineer - Associate,1,terraform,0.2838
+Cloud Engineer - Associate,2,bash scripting,0.2733
+Cloud Engineer - Associate,3,scripting,0.2733
+Cloud Engineer - Associate,4,bash,0.2733
+Cloud Engineer - Associate,5,aws,0.2733
+Cloud Engineer - Associate,6,networking fundamentals,0.2523
+Cloud Engineer - Associate,7,ci/cd,0.2312
+Cloud Engineer - Associate,8,ci/cd pipelines,0.2312
+Cloud Engineer - Associate,9,kubernetes,0.2312
+Cloud Engineer - Associate,10,networking,0.2197
+Cybersecurity Analyst - Trainee,1,security,0.3534
+Cybersecurity Analyst - Trainee,2,incident,0.2667
+Cybersecurity Analyst - Trainee,3,vulnerability assessment,0.2356
+Cybersecurity Analyst - Trainee,4,vulnerability,0.2356
+Cybersecurity Analyst - Trainee,5,assessment,0.2356
+Cybersecurity Analyst - Trainee,6,wireshark,0.2199
+Cybersecurity Analyst - Trainee,7,ethical,0.2199
+Cybersecurity Analyst - Trainee,8,ethical integrity,0.2199
+Cybersecurity Analyst - Trainee,9,report writing,0.2042
+Cybersecurity Analyst - Trainee,10,report,0.2042
+Data Analyst,1,data,0.4466
+Data Analyst,2,power bi,0.2419
+Data Analyst,3,bi,0.2419
+Data Analyst,4,data storytelling,0.2246
+Data Analyst,5,storytelling,0.2246
+Data Analyst,6,etl,0.2246
+Data Analyst,7,tableau,0.216
+Data Analyst,8,sql,0.2141
+Data Analyst,9,power,0.2107
+Data Analyst,10,statistics,0.2031
+Electrical Design Engineer - Fresher,1,electrical,0.6314
+Electrical Design Engineer - Fresher,2,standards,0.2264
+Electrical Design Engineer - Fresher,3,autocad electrical,0.2229
+Electrical Design Engineer - Fresher,4,switchgear,0.208
+Electrical Design Engineer - Fresher,5,power systems,0.2006
+Electrical Design Engineer - Fresher,6,load calculation,0.1857
+Electrical Design Engineer - Fresher,7,load,0.1857
+Electrical Design Engineer - Fresher,8,electrical load,0.1857
+Electrical Design Engineer - Fresher,9,calculation,0.1857
+Electrical Design Engineer - Fresher,10,matlab/simulink,0.1783
+Electronics Design Engineer - Fresher,1,electronics,0.3525
+Electronics Design Engineer - Fresher,2,pcb,0.2621
+Electronics Design Engineer - Fresher,3,circuit simulation,0.244
+Electronics Design Engineer - Fresher,4,signal integrity,0.244
+Electronics Design Engineer - Fresher,5,spice,0.244
+Electronics Design Engineer - Fresher,6,kicad altium,0.244
+Electronics Design Engineer - Fresher,7,kicad,0.244
+Electronics Design Engineer - Fresher,8,altium,0.244
+Electronics Design Engineer - Fresher,9,circuit,0.2125
+Electronics Design Engineer - Fresher,10,signal,0.2125
+Embedded Systems Engineer,1,embedded,0.6028
+Embedded Systems Engineer,2,debugging,0.4125
+Embedded Systems Engineer,3,rtos,0.2411
+Embedded Systems Engineer,4,microcontrollers,0.2325
+Embedded Systems Engineer,5,hardware-software,0.2239
+Embedded Systems Engineer,6,hardware-software debugging,0.2239
+Embedded Systems Engineer,7,bus,0.2067
+Embedded Systems Engineer,8,embedded linux,0.1981
+Embedded Systems Engineer,9,iot,0.1808
+Embedded Systems Engineer,10,attention,0.1568
+Frontend Developer,1,react,0.289
+Frontend Developer,2,responsive,0.289
+Frontend Developer,3,typescript,0.238
+Frontend Developer,4,javascript,0.2295
+Frontend Developer,5,html5,0.221
+Frontend Developer,6,css3,0.221
+Frontend Developer,7,next.js,0.2125
+Frontend Developer,8,responsive design,0.204
+Frontend Developer,9,redux,0.204
+Frontend Developer,10,ui/ux,0.1955
+Graduate Software Engineer,1,structures algorithms,0.2415
+Graduate Software Engineer,2,structures,0.2415
+Graduate Software Engineer,3,data structures,0.2415
+Graduate Software Engineer,4,algorithms,0.2415
+Graduate Software Engineer,5,continuous,0.2325
+Graduate Software Engineer,6,continuous learning,0.2325
+Graduate Software Engineer,7,unit,0.2236
+Graduate Software Engineer,8,unit testing,0.2236
+Graduate Software Engineer,9,agile/scrum,0.2236
+Graduate Software Engineer,10,object-oriented,0.2146
+Junior Data Scientist,1,seaborn,0.2819
+Junior Data Scientist,2,data,0.2753
+Junior Data Scientist,3,matplotlib,0.2527
+Junior Data Scientist,4,scikit-learn,0.243
+Junior Data Scientist,5,feature,0.2333
+Junior Data Scientist,6,feature engineering,0.2333
+Junior Data Scientist,7,statistics,0.2285
+Junior Data Scientist,8,hypothesis,0.2236
+Junior Data Scientist,9,hypothesis testing,0.2236
+Junior Data Scientist,10,numpy,0.2236
+Mechanical Design Engineer,1,ansys,0.3201
+Mechanical Design Engineer,2,design,0.3185
+Mechanical Design Engineer,3,solidworks,0.3091
+Mechanical Design Engineer,4,manufacturing,0.3076
+Mechanical Design Engineer,5,gd,0.2788
+Mechanical Design Engineer,6,dfm,0.2429
+Mechanical Design Engineer,7,processes,0.2429
+Mechanical Design Engineer,8,manufacturing processes,0.2429
+Mechanical Design Engineer,9,autocad,0.2323
+Mechanical Design Engineer,10,mechanical,0.2208
+Quality Engineer - Graduate Trainee,1,process,0.2875
+Quality Engineer - Graduate Trainee,2,process control,0.2304
+Quality Engineer - Graduate Trainee,3,control spc,0.2304
+Quality Engineer - Graduate Trainee,4,statistical process,0.2304
+Quality Engineer - Graduate Trainee,5,statistical,0.2304
+Quality Engineer - Graduate Trainee,6,spc,0.2304
+Quality Engineer - Graduate Trainee,7,quality,0.2274
+Quality Engineer - Graduate Trainee,8,metrology,0.2227
+Quality Engineer - Graduate Trainee,9,root,0.1996
+Quality Engineer - Graduate Trainee,10,cause analysis,0.1996

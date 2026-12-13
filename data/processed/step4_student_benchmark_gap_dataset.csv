@@ -1,0 +1,121 @@
+student_id,branch,cgpa,target_job_title,domain_cluster,must_have_match_pct,preferred_match_pct,project_score,resume_quality_score,readiness_score,readiness_tier,missing_must_have_count,missing_must_have_skills
+STU001,ISE,8.31,Backend Developer,Software & Cloud,100.0,40.0,100.0,65.4,82.81,Placement Ready (>=75),0,None
+STU002,CSE,6.99,Graduate Software Engineer,Software & Cloud,33.3,60.0,100.0,78.4,55.43,Moderate Gap (55-74),4,Object-Oriented Programming; Java; Python; SQL
+STU003,EEE,8.66,Electrical Design Engineer - Fresher,Core Engineering,60.0,60.0,100.0,96.1,71.41,Moderate Gap (55-74),2,AutoCAD Electrical; Electrical Load Calculation
+STU004,EEE,7.75,Electrical Design Engineer - Fresher,Core Engineering,80.0,40.0,50.0,69.8,65.97,Moderate Gap (55-74),1,Circuit Protection & Switchgear
+STU005,CSE,8.39,Graduate Software Engineer,Software & Cloud,16.7,60.0,50.0,61.3,37.03,High Skill Gap (<55),5,Data Structures & Algorithms; Java; Python; Git; SQL
+STU006,ECE,8.16,Graduate Software Engineer,Software & Cloud,66.7,80.0,100.0,65.0,74.08,Moderate Gap (55-74),2,Data Structures & Algorithms; Java
+STU007,AI & ML,9.23,Data Analyst,Data & AI,83.3,80.0,100.0,85.5,85.49,Placement Ready (>=75),1,SQL
+STU008,CSE,5.8,Cybersecurity Analyst - Trainee,Cybersecurity,33.3,0.0,50.0,78.8,35.99,High Skill Gap (<55),4,SIEM; Vulnerability Assessment; TCP/IP; Incident Response
+STU009,ISE,7.47,Backend Developer,Software & Cloud,33.3,40.0,100.0,72.8,50.59,High Skill Gap (<55),4,Java; SQL; REST APIs; Git
+STU010,Mechanical,7.01,Mechanical Design Engineer,Core Engineering,40.0,40.0,50.0,66.1,45.41,High Skill Gap (<55),3,AutoCAD; GD&T; Strength of Materials
+STU011,ISE,8.02,Backend Developer,Software & Cloud,66.7,20.0,100.0,53.8,60.4,Moderate Gap (55-74),2,Python; REST APIs
+STU012,AI & ML,7.27,AI/ML Engineer - Trainee,Data & AI,50.0,40.0,33.3,77.3,49.59,High Skill Gap (<55),3,Deep Learning; PyTorch; Git
+STU013,CSE,7.46,Cybersecurity Analyst - Trainee,Cybersecurity,16.7,20.0,50.0,58.4,28.59,High Skill Gap (<55),5,Network Security; Linux; Vulnerability Assessment; TCP/IP; Incident Response
+STU014,ECE,6.65,Graduate Software Engineer,Software & Cloud,50.0,20.0,100.0,73.5,55.02,Moderate Gap (55-74),3,Data Structures & Algorithms; Python; SQL
+STU015,AI & ML,7.76,Data Analyst,Data & AI,66.7,80.0,50.0,49.5,64.26,Moderate Gap (55-74),2,Excel; Power BI
+STU016,EEE,8.62,Electrical Design Engineer - Fresher,Core Engineering,40.0,0.0,50.0,65.5,37.33,High Skill Gap (<55),3,AutoCAD Electrical; Power Systems; Circuit Protection & Switchgear
+STU017,CSE,9.8,Graduate Software Engineer,Software & Cloud,100.0,80.0,0.0,47.9,73.19,Moderate Gap (55-74),0,None
+STU018,CSE,9.26,Cloud Engineer - Associate,Software & Cloud,83.3,80.0,100.0,63.7,82.22,Placement Ready (>=75),1,Docker
+STU019,Biomedical,6.53,Biomedical Engineer - Graduate,Core Engineering,40.0,20.0,0.0,69.2,34.38,High Skill Gap (<55),3,MATLAB; ISO 13485 / Regulatory Compliance; Equipment Calibration
+STU020,CSE,7.65,Cybersecurity Analyst - Trainee,Cybersecurity,83.3,20.0,100.0,98.0,75.37,Placement Ready (>=75),1,Linux
+STU021,CSE,7.91,Backend Developer,Software & Cloud,33.3,40.0,0.0,68.6,34.96,High Skill Gap (<55),4,Python; Java; REST APIs; Git
+STU022,CSE,7.94,Backend Developer,Software & Cloud,66.7,40.0,100.0,68.0,66.53,Moderate Gap (55-74),2,Java; REST APIs
+STU023,ECE,7.83,Graduate Software Engineer,Software & Cloud,50.0,20.0,100.0,75.6,55.34,Moderate Gap (55-74),3,Object-Oriented Programming; Python; Git
+STU024,CSE,7.5,Frontend Developer,Software & Cloud,33.3,20.0,0.0,87.8,33.84,High Skill Gap (<55),4,HTML5; CSS3; JavaScript; React
+STU025,Biomedical,9.39,Biomedical Engineer - Graduate,Core Engineering,20.0,80.0,50.0,79.7,45.45,High Skill Gap (<55),4,Medical Instrumentation; MATLAB; ISO 13485 / Regulatory Compliance; Equipment Calibration
+STU026,ECE,8.83,Embedded Systems Engineer,Electronics & Embedded,40.0,40.0,50.0,67.3,45.59,High Skill Gap (<55),3,Embedded C; Microcontrollers (ARM/STM32); RTOS
+STU027,AI & ML,8.57,Junior Data Scientist,Data & AI,57.1,20.0,33.3,84.8,50.29,High Skill Gap (<55),3,Python; Machine Learning; Scikit-Learn
+STU028,Biomedical,7.71,Biomedical Engineer - Graduate,Core Engineering,80.0,0.0,50.0,78.0,59.2,Moderate Gap (55-74),1,Medical Instrumentation
+STU029,AI & ML,7.14,AI/ML Engineer - Trainee,Data & AI,33.3,0.0,0.0,65.6,26.51,High Skill Gap (<55),4,Python; PyTorch; Machine Learning; Git
+STU030,Biomedical,8.48,Biomedical Engineer - Graduate,Core Engineering,60.0,40.0,100.0,94.7,67.2,Moderate Gap (55-74),2,Biomedical Signal Processing; MATLAB
+STU031,AI & ML,8.14,AI/ML Engineer - Trainee,Data & AI,16.7,100.0,66.7,98.0,53.03,High Skill Gap (<55),5,Python; Deep Learning; PyTorch; NLP; Machine Learning
+STU032,ISE,8.06,Cloud Engineer - Associate,Software & Cloud,33.3,60.0,50.0,98.0,50.87,High Skill Gap (<55),4,AWS; Docker; Bash Scripting; Git
+STU033,CSE,7.9,Cloud Engineer - Associate,Software & Cloud,33.3,20.0,100.0,77.4,47.28,High Skill Gap (<55),4,AWS; Linux; Networking Fundamentals; Bash Scripting
+STU034,CSE,6.87,Cybersecurity Analyst - Trainee,Cybersecurity,0.0,20.0,100.0,65.6,28.84,High Skill Gap (<55),6,Network Security; Linux; SIEM; Vulnerability Assessment; TCP/IP; Incident Response
+STU035,Mechanical,7.16,Quality Engineer - Graduate Trainee,Core Engineering,80.0,20.0,0.0,66.2,53.93,High Skill Gap (<55),1,Statistical Process Control (SPC)
+STU036,Civil,8.57,Civil Site Engineer - Graduate,Core Engineering,80.0,60.0,100.0,65.3,76.8,Placement Ready (>=75),1,AutoCAD
+STU037,AI & ML,6.86,Data Analyst,Data & AI,50.0,20.0,100.0,50.8,51.62,High Skill Gap (<55),3,Python; Power BI; Data Cleaning
+STU038,ECE,6.14,Embedded Systems Engineer,Electronics & Embedded,20.0,20.0,100.0,88.9,42.34,High Skill Gap (<55),4,Embedded C; Microcontrollers (ARM/STM32); RTOS; Debugging Tools
+STU039,Mechanical,5.8,Quality Engineer - Graduate Trainee,Core Engineering,20.0,20.0,100.0,83.6,41.54,High Skill Gap (<55),4,Quality Management Systems (ISO 9001); Statistical Process Control (SPC); GD&T; Inspection & Metrology
+STU040,Mechanical,8.39,Quality Engineer - Graduate Trainee,Core Engineering,60.0,60.0,100.0,62.6,66.39,Moderate Gap (55-74),2,Root Cause Analysis (5-Why / Fishbone); Statistical Process Control (SPC)
+STU041,EEE,8.56,Embedded Systems Engineer,Electronics & Embedded,80.0,20.0,100.0,58.2,67.73,Moderate Gap (55-74),1,Embedded C
+STU042,EEE,8.3,Embedded Systems Engineer,Electronics & Embedded,40.0,20.0,100.0,83.7,51.55,High Skill Gap (<55),3,Embedded C; Microcontrollers (ARM/STM32); Debugging Tools
+STU043,ECE,7.65,Embedded Systems Engineer,Electronics & Embedded,20.0,40.0,100.0,85.5,45.83,High Skill Gap (<55),4,Embedded C; Microcontrollers (ARM/STM32); RTOS; Debugging Tools
+STU044,ISE,7.43,Backend Developer,Software & Cloud,33.3,0.0,100.0,79.4,43.58,High Skill Gap (<55),4,Java; SQL; REST APIs; Git
+STU045,CSE,8.2,Graduate Software Engineer,Software & Cloud,66.7,20.0,50.0,98.0,59.53,Moderate Gap (55-74),2,Python; Git
+STU046,Civil,7.94,Civil Site Engineer - Graduate,Core Engineering,20.0,0.0,100.0,84.2,37.63,High Skill Gap (<55),4,AutoCAD; Structural Analysis; Quantity Surveying & Estimation; Concrete & Material Testing
+STU047,Chemical,9.8,Chemical Process Engineer - Trainee,Core Engineering,100.0,80.0,100.0,81.3,93.19,Placement Ready (>=75),0,None
+STU048,CSE,7.69,Cloud Engineer - Associate,Software & Cloud,66.7,40.0,100.0,78.4,68.09,Moderate Gap (55-74),2,AWS; Bash Scripting
+STU049,ISE,7.86,Graduate Software Engineer,Software & Cloud,83.3,20.0,100.0,73.7,71.72,Moderate Gap (55-74),1,Object-Oriented Programming
+STU050,CSE,7.37,Frontend Developer,Software & Cloud,16.7,20.0,50.0,70.9,30.47,High Skill Gap (<55),5,HTML5; JavaScript; React; TypeScript; Git
+STU051,ECE,7.4,Embedded Systems Engineer,Electronics & Embedded,60.0,20.0,100.0,80.9,61.13,Moderate Gap (55-74),2,Embedded C; Debugging Tools
+STU052,CSE,6.43,Cybersecurity Analyst - Trainee,Cybersecurity,16.7,0.0,100.0,98.0,38.03,High Skill Gap (<55),5,Network Security; Linux; SIEM; TCP/IP; Incident Response
+STU053,Civil,8.68,Civil Site Engineer - Graduate,Core Engineering,80.0,40.0,100.0,73.6,74.04,Moderate Gap (55-74),1,AutoCAD
+STU054,ISE,7.95,Cloud Engineer - Associate,Software & Cloud,66.7,80.0,50.0,92.4,70.69,Moderate Gap (55-74),2,AWS; Git
+STU055,AI & ML,7.72,Junior Data Scientist,Data & AI,57.1,60.0,66.7,85.3,63.37,Moderate Gap (55-74),3,Machine Learning; NumPy; Statistics
+STU056,ECE,7.81,Electronics Design Engineer - Fresher,Electronics & Embedded,40.0,40.0,50.0,58.3,44.24,High Skill Gap (<55),3,Circuit Simulation (SPICE); KiCad / Altium; Oscilloscope & Multimeter
+STU057,EEE,6.53,Embedded Systems Engineer,Electronics & Embedded,20.0,40.0,50.0,68.4,35.76,High Skill Gap (<55),4,Embedded C; Microcontrollers (ARM/STM32); RTOS; Debugging Tools
+STU058,ECE,8.54,Graduate Software Engineer,Software & Cloud,50.0,20.0,50.0,82.7,48.91,High Skill Gap (<55),3,Data Structures & Algorithms; Object-Oriented Programming; Java
+STU059,Biomedical,8.23,Biomedical Engineer - Graduate,Core Engineering,20.0,60.0,0.0,71.0,32.65,High Skill Gap (<55),4,Medical Instrumentation; Biomedical Signal Processing; ISO 13485 / Regulatory Compliance; Equipment Calibration
+STU060,CSE,5.8,Cybersecurity Analyst - Trainee,Cybersecurity,0.0,0.0,50.0,92.2,21.33,High Skill Gap (<55),6,Network Security; Linux; SIEM; Vulnerability Assessment; TCP/IP; Incident Response
+STU061,CSE,7.41,Backend Developer,Software & Cloud,16.7,40.0,50.0,93.7,37.89,High Skill Gap (<55),5,Python; Java; SQL; REST APIs; PostgreSQL
+STU062,CSE,8.24,Frontend Developer,Software & Cloud,66.7,20.0,100.0,70.5,62.91,Moderate Gap (55-74),2,TypeScript; Git
+STU063,AI & ML,8.84,AI/ML Engineer - Trainee,Data & AI,83.3,40.0,66.7,96.7,74.17,Moderate Gap (55-74),1,Git
+STU064,Mechanical,9.75,Quality Engineer - Graduate Trainee,Core Engineering,80.0,80.0,0.0,64.7,65.7,Moderate Gap (55-74),1,Statistical Process Control (SPC)
+STU065,ISE,7.13,Backend Developer,Software & Cloud,50.0,40.0,100.0,75.5,59.33,Moderate Gap (55-74),3,Python; REST APIs; PostgreSQL
+STU066,EEE,8.2,Electrical Design Engineer - Fresher,Core Engineering,80.0,60.0,100.0,82.9,79.44,Placement Ready (>=75),1,Power Systems
+STU067,AI & ML,7.71,Data Analyst,Data & AI,33.3,40.0,50.0,76.1,43.58,High Skill Gap (<55),4,Python; Power BI; Data Cleaning; Statistics
+STU068,ECE,7.52,Graduate Software Engineer,Software & Cloud,66.7,40.0,100.0,64.6,66.02,Moderate Gap (55-74),2,Java; SQL
+STU069,CSE,8.16,Backend Developer,Software & Cloud,66.7,40.0,0.0,66.6,51.32,High Skill Gap (<55),2,PostgreSQL; Git
+STU070,Mechanical,8.56,Mechanical Design Engineer,Core Engineering,40.0,20.0,100.0,67.1,49.06,High Skill Gap (<55),3,SolidWorks; Finite Element Analysis (ANSYS); Strength of Materials
+STU071,ISE,7.25,Data Analyst,Data & AI,33.3,20.0,100.0,64.6,45.36,High Skill Gap (<55),4,Python; Power BI; Data Cleaning; Statistics
+STU072,CSE,9.24,Cloud Engineer - Associate,Software & Cloud,100.0,60.0,100.0,95.0,91.25,Placement Ready (>=75),0,None
+STU073,Mechanical,7.03,Quality Engineer - Graduate Trainee,Core Engineering,40.0,20.0,0.0,73.3,34.99,High Skill Gap (<55),3,Root Cause Analysis (5-Why / Fishbone); GD&T; Inspection & Metrology
+STU074,ISE,7.45,Backend Developer,Software & Cloud,50.0,20.0,100.0,89.1,57.36,Moderate Gap (55-74),3,Java; REST APIs; PostgreSQL
+STU075,Biomedical,7.97,Biomedical Engineer - Graduate,Core Engineering,20.0,40.0,100.0,81.3,45.2,High Skill Gap (<55),4,Medical Instrumentation; Biomedical Signal Processing; ISO 13485 / Regulatory Compliance; Equipment Calibration
+STU076,AI & ML,6.97,Data Analyst,Data & AI,16.7,20.0,0.0,66.6,22.32,High Skill Gap (<55),5,SQL; Python; Excel; Power BI; Data Cleaning
+STU077,CSE,7.56,Frontend Developer,Software & Cloud,16.7,20.0,100.0,78.9,39.17,High Skill Gap (<55),5,HTML5; JavaScript; React; TypeScript; Git
+STU078,Mechanical,8.4,Mechanical Design Engineer,Core Engineering,20.0,60.0,100.0,51.9,44.78,High Skill Gap (<55),4,SolidWorks; GD&T; Finite Element Analysis (ANSYS); Strength of Materials
+STU079,AI & ML,7.68,Junior Data Scientist,Data & AI,42.9,20.0,33.3,62.1,39.74,High Skill Gap (<55),4,Python; Machine Learning; Scikit-Learn; NumPy
+STU080,Civil,6.22,Civil Site Engineer - Graduate,Core Engineering,20.0,0.0,100.0,64.8,34.72,High Skill Gap (<55),4,AutoCAD; Structural Analysis; Construction Site Supervision; Concrete & Material Testing
+STU081,EEE,8.73,Embedded Systems Engineer,Electronics & Embedded,100.0,60.0,50.0,77.3,81.09,Placement Ready (>=75),0,None
+STU082,CSE,7.44,Backend Developer,Software & Cloud,50.0,40.0,0.0,40.0,39.0,High Skill Gap (<55),3,Python; REST APIs; PostgreSQL
+STU083,Biomedical,7.23,Biomedical Engineer - Graduate,Core Engineering,60.0,40.0,100.0,81.1,65.16,Moderate Gap (55-74),2,Biomedical Signal Processing; Equipment Calibration
+STU084,CSE,8.79,Frontend Developer,Software & Cloud,100.0,40.0,100.0,90.6,86.59,Placement Ready (>=75),0,None
+STU085,ISE,8.62,Data Analyst,Data & AI,66.7,40.0,100.0,72.1,67.15,Moderate Gap (55-74),2,SQL; Excel
+STU086,CSE,9.25,Graduate Software Engineer,Software & Cloud,83.3,80.0,100.0,88.1,85.88,Placement Ready (>=75),1,Python
+STU087,Chemical,7.64,Chemical Process Engineer - Trainee,Core Engineering,60.0,60.0,100.0,79.5,68.92,Moderate Gap (55-74),2,Process Simulation (Aspen HYSYS); P&ID Interpretation
+STU088,EEE,6.95,Electrical Design Engineer - Fresher,Core Engineering,40.0,40.0,100.0,74.9,54.23,High Skill Gap (<55),3,AutoCAD Electrical; Power Systems; Electrical Load Calculation
+STU089,CSE,7.61,Cybersecurity Analyst - Trainee,Cybersecurity,50.0,40.0,50.0,79.6,52.44,High Skill Gap (<55),3,Linux; Vulnerability Assessment; TCP/IP
+STU090,ECE,6.88,Embedded Systems Engineer,Electronics & Embedded,40.0,40.0,50.0,70.5,46.08,High Skill Gap (<55),3,Microcontrollers (ARM/STM32); RTOS; UART/SPI/I2C
+STU091,CSE,9.27,Graduate Software Engineer,Software & Cloud,83.3,40.0,100.0,86.9,77.7,Placement Ready (>=75),1,SQL
+STU092,ISE,7.35,Data Analyst,Data & AI,33.3,0.0,100.0,71.2,42.35,High Skill Gap (<55),4,SQL; Excel; Data Cleaning; Statistics
+STU093,CSE,8.96,Cloud Engineer - Associate,Software & Cloud,83.3,60.0,0.0,83.7,66.22,Moderate Gap (55-74),1,Networking Fundamentals
+STU094,EEE,8.88,Embedded Systems Engineer,Electronics & Embedded,80.0,40.0,50.0,76.0,66.9,Moderate Gap (55-74),1,UART/SPI/I2C
+STU095,CSE,7.9,Graduate Software Engineer,Software & Cloud,33.3,20.0,100.0,51.4,43.38,High Skill Gap (<55),4,Data Structures & Algorithms; Java; Python; SQL
+STU096,EEE,7.28,Electrical Design Engineer - Fresher,Core Engineering,80.0,20.0,100.0,87.9,72.19,Moderate Gap (55-74),1,PLC & SCADA
+STU097,AI & ML,8.28,AI/ML Engineer - Trainee,Data & AI,83.3,40.0,33.3,88.0,67.87,Moderate Gap (55-74),1,Git
+STU098,CSE,7.03,Backend Developer,Software & Cloud,50.0,60.0,50.0,79.8,56.47,Moderate Gap (55-74),3,Java; SQL; PostgreSQL
+STU099,EEE,9.14,Embedded Systems Engineer,Electronics & Embedded,100.0,20.0,100.0,92.9,82.94,Placement Ready (>=75),0,None
+STU100,CSE,7.36,Cybersecurity Analyst - Trainee,Cybersecurity,66.7,40.0,50.0,40.0,54.83,High Skill Gap (<55),2,SIEM; TCP/IP
+STU101,ECE,6.37,Graduate Software Engineer,Software & Cloud,50.0,20.0,0.0,73.9,40.09,High Skill Gap (<55),3,Java; Git; SQL
+STU102,ECE,7.34,Embedded Systems Engineer,Electronics & Embedded,40.0,0.0,0.0,98.0,34.7,High Skill Gap (<55),3,Microcontrollers (ARM/STM32); UART/SPI/I2C; Debugging Tools
+STU103,AI & ML,7.34,Data Analyst,Data & AI,50.0,0.0,100.0,72.9,50.94,High Skill Gap (<55),3,Python; Excel; Power BI
+STU104,ECE,7.19,Electronics Design Engineer - Fresher,Electronics & Embedded,60.0,40.0,100.0,86.3,65.94,Moderate Gap (55-74),2,Analog & Digital Electronics; Oscilloscope & Multimeter
+STU105,Chemical,7.3,Chemical Process Engineer - Trainee,Core Engineering,0.0,40.0,50.0,87.0,28.55,High Skill Gap (<55),5,Process Simulation (Aspen HYSYS); Mass & Energy Balance; P&ID Interpretation; Thermodynamics; Process Safety (HAZOP)
+STU106,AI & ML,7.42,AI/ML Engineer - Trainee,Data & AI,16.7,40.0,66.7,63.4,35.84,High Skill Gap (<55),5,Python; Deep Learning; PyTorch; Machine Learning; Git
+STU107,ECE,6.97,Graduate Software Engineer,Software & Cloud,50.0,20.0,100.0,81.0,56.15,Moderate Gap (55-74),3,Data Structures & Algorithms; Object-Oriented Programming; Java
+STU108,ISE,8.7,Cloud Engineer - Associate,Software & Cloud,50.0,60.0,100.0,76.9,63.53,Moderate Gap (55-74),3,Networking Fundamentals; Bash Scripting; Git
+STU109,ECE,8.05,Electronics Design Engineer - Fresher,Electronics & Embedded,20.0,20.0,100.0,77.3,40.59,High Skill Gap (<55),4,PCB Design; Analog & Digital Electronics; KiCad / Altium; Oscilloscope & Multimeter
+STU110,CSE,7.5,Cybersecurity Analyst - Trainee,Cybersecurity,50.0,20.0,0.0,57.5,37.62,High Skill Gap (<55),3,Linux; SIEM; Vulnerability Assessment
+STU111,ISE,8.8,Cloud Engineer - Associate,Software & Cloud,66.7,60.0,100.0,64.9,70.07,Moderate Gap (55-74),2,AWS; Linux
+STU112,Mechanical,8.57,Mechanical Design Engineer,Core Engineering,60.0,0.0,50.0,86.3,50.45,High Skill Gap (<55),2,SolidWorks; Finite Element Analysis (ANSYS)
+STU113,Civil,7.35,Civil Site Engineer - Graduate,Core Engineering,0.0,20.0,0.0,55.8,12.37,High Skill Gap (<55),5,AutoCAD; Structural Analysis; Quantity Surveying & Estimation; Construction Site Supervision; Concrete & Material Testing
+STU114,CSE,7.62,Cloud Engineer - Associate,Software & Cloud,83.3,40.0,100.0,60.0,73.67,Moderate Gap (55-74),1,AWS
+STU115,CSE,5.8,Cloud Engineer - Associate,Software & Cloud,16.7,20.0,100.0,86.4,40.29,High Skill Gap (<55),5,AWS; Linux; Networking Fundamentals; Bash Scripting; Git
+STU116,CSE,8.25,Frontend Developer,Software & Cloud,83.3,20.0,50.0,73.5,64.19,Moderate Gap (55-74),1,HTML5
+STU117,EEE,6.71,Electrical Design Engineer - Fresher,Core Engineering,40.0,20.0,50.0,81.7,43.76,High Skill Gap (<55),3,AutoCAD Electrical; Power Systems; PLC & SCADA
+STU118,ISE,7.3,Cloud Engineer - Associate,Software & Cloud,50.0,20.0,50.0,62.8,45.92,High Skill Gap (<55),3,Docker; Networking Fundamentals; Git
+STU119,CSE,7.92,Graduate Software Engineer,Software & Cloud,50.0,40.0,100.0,86.3,60.95,Moderate Gap (55-74),3,Java; Python; SQL
+STU120,Biomedical,6.81,Biomedical Engineer - Graduate,Core Engineering,20.0,60.0,100.0,75.6,48.34,High Skill Gap (<55),4,Medical Instrumentation; Biomedical Signal Processing; ISO 13485 / Regulatory Compliance; Equipment Calibration

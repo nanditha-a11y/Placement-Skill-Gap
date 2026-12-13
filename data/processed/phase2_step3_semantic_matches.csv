@@ -1,0 +1,4 @@
+file_name,candidate_name,target_job_title,must_have_score_100,preferred_score_100,partial_must_have,missing_must_have,missing_preferred
+sample_strong_backend_dev.docx,Priya Nair,Backend Developer,100.0,80.0,None,None,None
+sample_strong_data_analyst.pdf,Aarav Sharma,Data Analyst,50.0,50.0,Excel (~SQL: 0.6186); Data Cleaning (~Machine Learning: 0.6534),Power BI; Statistics,Tableau; A/B Testing
+sample_weak_mechanical.pdf,Rohan Verma,Mechanical Design Engineer,70.0,50.0,Finite Element Analysis (ANSYS) (~CAD Modeling: 0.6858),Strength of Materials,CATIA / Creo

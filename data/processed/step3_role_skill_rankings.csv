@@ -1,0 +1,234 @@
+job_title,domain_cluster,skill,skill_type,jd_mentions,must_have_count,preferred_count,demand_score,mention_pct,role_rank
+AI/ML Engineer - Trainee,Data & AI,Adaptability,Soft,15,0,0,7.5,75.0,2
+AI/ML Engineer - Trainee,Data & AI,Collaboration,Soft,14,0,0,7.0,70.0,3
+AI/ML Engineer - Trainee,Data & AI,Deep Learning,Technical,17,17,0,17.0,85.0,2
+AI/ML Engineer - Trainee,Data & AI,Docker,Technical,15,0,15,7.5,75.0,4
+AI/ML Engineer - Trainee,Data & AI,FastAPI,Technical,14,0,14,7.0,70.0,5
+AI/ML Engineer - Trainee,Data & AI,Git,Technical,17,17,0,17.0,85.0,2
+AI/ML Engineer - Trainee,Data & AI,Hugging Face Transformers,Technical,13,0,13,6.5,65.0,6
+AI/ML Engineer - Trainee,Data & AI,Machine Learning,Technical,17,17,0,17.0,85.0,2
+AI/ML Engineer - Trainee,Data & AI,NLP,Technical,15,15,0,15.0,75.0,3
+AI/ML Engineer - Trainee,Data & AI,Problem Solving,Soft,16,0,0,8.0,80.0,1
+AI/ML Engineer - Trainee,Data & AI,PyTorch,Technical,19,19,0,19.0,95.0,1
+AI/ML Engineer - Trainee,Data & AI,Python,Technical,19,19,0,19.0,95.0,1
+AI/ML Engineer - Trainee,Data & AI,Research Mindset,Soft,12,0,0,6.0,60.0,4
+AI/ML Engineer - Trainee,Data & AI,TensorFlow,Technical,15,0,15,7.5,75.0,4
+AI/ML Engineer - Trainee,Data & AI,Vector Databases,Technical,14,0,14,7.0,70.0,5
+Backend Developer,Software & Cloud,Docker,Technical,15,0,15,7.5,75.0,6
+Backend Developer,Software & Cloud,FastAPI,Technical,16,0,16,8.0,80.0,5
+Backend Developer,Software & Cloud,Git,Technical,16,16,0,16.0,80.0,2
+Backend Developer,Software & Cloud,Java,Technical,18,18,0,18.0,90.0,1
+Backend Developer,Software & Cloud,Node.js,Technical,15,0,15,7.5,75.0,6
+Backend Developer,Software & Cloud,Ownership,Soft,15,0,0,7.5,75.0,1
+Backend Developer,Software & Cloud,PostgreSQL,Technical,18,18,0,18.0,90.0,1
+Backend Developer,Software & Cloud,Problem Solving,Soft,13,0,0,6.5,65.0,3
+Backend Developer,Software & Cloud,Python,Technical,15,15,0,15.0,75.0,3
+Backend Developer,Software & Cloud,REST APIs,Technical,13,13,0,13.0,65.0,4
+Backend Developer,Software & Cloud,Redis,Technical,14,0,14,7.0,70.0,7
+Backend Developer,Software & Cloud,SQL,Technical,16,16,0,16.0,80.0,2
+Backend Developer,Software & Cloud,Spring Boot,Technical,14,0,14,7.0,70.0,7
+Backend Developer,Software & Cloud,System Thinking,Soft,14,0,0,7.0,70.0,2
+Backend Developer,Software & Cloud,Team Collaboration,Soft,14,0,0,7.0,70.0,2
+Biomedical Engineer - Graduate,Core Engineering,Analytical Thinking,Soft,14,0,0,7.0,70.0,4
+Biomedical Engineer - Graduate,Core Engineering,Biomechanics,Technical,15,0,15,7.5,75.0,5
+Biomedical Engineer - Graduate,Core Engineering,Biomedical Signal Processing,Technical,20,20,0,20.0,100.0,1
+Biomedical Engineer - Graduate,Core Engineering,CAD Modeling,Technical,14,0,14,7.0,70.0,6
+Biomedical Engineer - Graduate,Core Engineering,Clinical Trials Support,Technical,16,0,16,8.0,80.0,4
+Biomedical Engineer - Graduate,Core Engineering,Cross-Disciplinary Communication,Soft,15,0,0,7.5,75.0,3
+Biomedical Engineer - Graduate,Core Engineering,Documentation,Soft,17,0,0,8.5,85.0,1
+Biomedical Engineer - Graduate,Core Engineering,Empathy & Patient Safety,Soft,16,0,0,8.0,80.0,2
+Biomedical Engineer - Graduate,Core Engineering,Equipment Calibration,Technical,19,19,0,19.0,95.0,2
+Biomedical Engineer - Graduate,Core Engineering,ISO 13485 / Regulatory Compliance,Technical,18,18,0,18.0,90.0,3
+Biomedical Engineer - Graduate,Core Engineering,LabVIEW,Technical,12,0,12,6.0,60.0,7
+Biomedical Engineer - Graduate,Core Engineering,MATLAB,Technical,18,18,0,18.0,90.0,3
+Biomedical Engineer - Graduate,Core Engineering,Medical Instrumentation,Technical,18,18,0,18.0,90.0,3
+Biomedical Engineer - Graduate,Core Engineering,Python,Technical,16,0,16,8.0,80.0,4
+Chemical Process Engineer - Trainee,Core Engineering,Analytical Problem Solving,Soft,16,0,0,8.0,80.0,2
+Chemical Process Engineer - Trainee,Core Engineering,Excel,Technical,14,0,14,7.0,70.0,6
+Chemical Process Engineer - Trainee,Core Engineering,Fluid Mechanics,Technical,13,0,13,6.5,65.0,7
+Chemical Process Engineer - Trainee,Core Engineering,Heat Exchanger Design,Technical,18,0,18,9.0,90.0,4
+Chemical Process Engineer - Trainee,Core Engineering,MATLAB,Technical,15,0,15,7.5,75.0,5
+Chemical Process Engineer - Trainee,Core Engineering,Mass & Energy Balance,Technical,19,19,0,19.0,95.0,1
+Chemical Process Engineer - Trainee,Core Engineering,P&ID Interpretation,Technical,18,18,0,18.0,90.0,2
+Chemical Process Engineer - Trainee,Core Engineering,Process Safety (HAZOP),Technical,16,16,0,16.0,80.0,3
+Chemical Process Engineer - Trainee,Core Engineering,Process Simulation (Aspen HYSYS),Technical,16,16,0,16.0,80.0,3
+Chemical Process Engineer - Trainee,Core Engineering,Safety First Mindset,Soft,15,0,0,7.5,75.0,3
+Chemical Process Engineer - Trainee,Core Engineering,Six Sigma,Technical,15,0,15,7.5,75.0,5
+Chemical Process Engineer - Trainee,Core Engineering,Teamwork,Soft,17,0,0,8.5,85.0,1
+Chemical Process Engineer - Trainee,Core Engineering,Technical Reporting,Soft,13,0,0,6.5,65.0,4
+Chemical Process Engineer - Trainee,Core Engineering,Thermodynamics,Technical,19,19,0,19.0,95.0,1
+Civil Site Engineer - Graduate,Core Engineering,AutoCAD,Technical,18,18,0,18.0,90.0,2
+Civil Site Engineer - Graduate,Core Engineering,Concrete & Material Testing,Technical,18,18,0,18.0,90.0,2
+Civil Site Engineer - Graduate,Core Engineering,Construction Site Supervision,Technical,19,19,0,19.0,95.0,1
+Civil Site Engineer - Graduate,Core Engineering,IS Codes,Technical,16,0,16,8.0,80.0,7
+Civil Site Engineer - Graduate,Core Engineering,MS Project,Technical,17,0,17,8.5,85.0,6
+Civil Site Engineer - Graduate,Core Engineering,Quantity Surveying & Estimation,Technical,16,16,0,16.0,80.0,4
+Civil Site Engineer - Graduate,Core Engineering,Revit BIM,Technical,19,0,19,9.5,95.0,5
+Civil Site Engineer - Graduate,Core Engineering,STAAD.Pro,Technical,17,0,17,8.5,85.0,6
+Civil Site Engineer - Graduate,Core Engineering,Safety Compliance,Soft,18,0,0,9.0,90.0,1
+Civil Site Engineer - Graduate,Core Engineering,Site Leadership,Soft,15,0,0,7.5,75.0,2
+Civil Site Engineer - Graduate,Core Engineering,Structural Analysis,Technical,17,17,0,17.0,85.0,3
+Civil Site Engineer - Graduate,Core Engineering,Surveying (Total Station),Technical,14,0,14,7.0,70.0,8
+Civil Site Engineer - Graduate,Core Engineering,Time Management,Soft,14,0,0,7.0,70.0,3
+Civil Site Engineer - Graduate,Core Engineering,Vendor Coordination,Soft,18,0,0,9.0,90.0,1
+Cloud Engineer - Associate,Software & Cloud,AWS,Technical,16,16,0,16.0,80.0,3
+Cloud Engineer - Associate,Software & Cloud,Analytical Thinking,Soft,14,0,0,7.0,70.0,2
+Cloud Engineer - Associate,Software & Cloud,Bash Scripting,Technical,16,16,0,16.0,80.0,3
+Cloud Engineer - Associate,Software & Cloud,CI/CD Pipelines,Technical,12,0,12,6.0,60.0,8
+Cloud Engineer - Associate,Software & Cloud,Cross-Team Collaboration,Soft,15,0,0,7.5,75.0,1
+Cloud Engineer - Associate,Software & Cloud,Docker,Technical,14,14,0,14.0,70.0,4
+Cloud Engineer - Associate,Software & Cloud,Documentation,Soft,12,0,0,6.0,60.0,3
+Cloud Engineer - Associate,Software & Cloud,Git,Technical,17,17,0,17.0,85.0,2
+Cloud Engineer - Associate,Software & Cloud,Incident Response Calmness,Soft,14,0,0,7.0,70.0,2
+Cloud Engineer - Associate,Software & Cloud,Kubernetes,Technical,12,0,12,6.0,60.0,8
+Cloud Engineer - Associate,Software & Cloud,Linux,Technical,19,19,0,19.0,95.0,1
+Cloud Engineer - Associate,Software & Cloud,Microsoft Azure,Technical,14,0,14,7.0,70.0,7
+Cloud Engineer - Associate,Software & Cloud,Networking Fundamentals,Technical,14,14,0,14.0,70.0,4
+Cloud Engineer - Associate,Software & Cloud,Python,Technical,16,0,16,8.0,80.0,6
+Cloud Engineer - Associate,Software & Cloud,Terraform,Technical,17,0,17,8.5,85.0,5
+Cybersecurity Analyst - Trainee,Cybersecurity,Analytical Thinking,Soft,17,0,0,8.5,85.0,2
+Cybersecurity Analyst - Trainee,Cybersecurity,Ethical Integrity,Soft,18,0,0,9.0,90.0,1
+Cybersecurity Analyst - Trainee,Cybersecurity,Firewalls,Technical,14,0,14,7.0,70.0,8
+Cybersecurity Analyst - Trainee,Cybersecurity,Incident Response,Technical,19,19,0,19.0,95.0,2
+Cybersecurity Analyst - Trainee,Cybersecurity,Linux,Technical,17,17,0,17.0,85.0,3
+Cybersecurity Analyst - Trainee,Cybersecurity,Network Security,Technical,15,15,0,15.0,75.0,4
+Cybersecurity Analyst - Trainee,Cybersecurity,Nmap,Technical,16,0,16,8.0,80.0,7
+Cybersecurity Analyst - Trainee,Cybersecurity,OWASP Top 10,Technical,13,0,13,6.5,65.0,9
+Cybersecurity Analyst - Trainee,Cybersecurity,Python,Technical,11,0,11,5.5,55.0,10
+Cybersecurity Analyst - Trainee,Cybersecurity,Report Writing,Soft,16,0,0,8.0,80.0,3
+Cybersecurity Analyst - Trainee,Cybersecurity,SIEM,Technical,12,12,0,12.0,60.0,5
+Cybersecurity Analyst - Trainee,Cybersecurity,TCP/IP,Technical,15,15,0,15.0,75.0,4
+Cybersecurity Analyst - Trainee,Cybersecurity,Vigilance,Soft,14,0,0,7.0,70.0,4
+Cybersecurity Analyst - Trainee,Cybersecurity,Vulnerability Assessment,Technical,20,20,0,20.0,100.0,1
+Cybersecurity Analyst - Trainee,Cybersecurity,Wireshark,Technical,18,0,18,9.0,90.0,6
+Data Analyst,Data & AI,A/B Testing,Technical,13,0,13,6.5,65.0,8
+Data Analyst,Data & AI,Analytical Thinking,Soft,10,0,0,5.0,50.0,4
+Data Analyst,Data & AI,Attention to Detail,Soft,15,0,0,7.5,75.0,3
+Data Analyst,Data & AI,Data Cleaning,Technical,17,17,0,17.0,85.0,3
+Data Analyst,Data & AI,Data Storytelling,Soft,16,0,0,8.0,80.0,2
+Data Analyst,Data & AI,ETL,Technical,16,0,16,8.0,80.0,5
+Data Analyst,Data & AI,Excel,Technical,18,18,0,18.0,90.0,2
+Data Analyst,Data & AI,Pandas,Technical,14,0,14,7.0,70.0,7
+Data Analyst,Data & AI,PostgreSQL,Technical,11,0,11,5.5,55.0,9
+Data Analyst,Data & AI,Power BI,Technical,18,18,0,18.0,90.0,2
+Data Analyst,Data & AI,Python,Technical,19,19,0,19.0,95.0,1
+Data Analyst,Data & AI,SQL,Technical,15,15,0,15.0,75.0,4
+Data Analyst,Data & AI,Stakeholder Communication,Soft,17,0,0,8.5,85.0,1
+Data Analyst,Data & AI,Statistics,Technical,17,17,0,17.0,85.0,3
+Data Analyst,Data & AI,Tableau,Technical,15,0,15,7.5,75.0,6
+Electrical Design Engineer - Fresher,Core Engineering,Attention to Detail,Soft,16,0,0,8.0,80.0,2
+Electrical Design Engineer - Fresher,Core Engineering,AutoCAD Electrical,Technical,20,20,0,20.0,100.0,1
+Electrical Design Engineer - Fresher,Core Engineering,Circuit Protection & Switchgear,Technical,18,18,0,18.0,90.0,2
+Electrical Design Engineer - Fresher,Core Engineering,Control Panels,Technical,12,0,12,6.0,60.0,8
+Electrical Design Engineer - Fresher,Core Engineering,ETAP,Technical,12,0,12,6.0,60.0,8
+Electrical Design Engineer - Fresher,Core Engineering,Electrical Load Calculation,Technical,15,15,0,15.0,75.0,4
+Electrical Design Engineer - Fresher,Core Engineering,IEC/NEC Standards,Technical,15,0,15,7.5,75.0,5
+Electrical Design Engineer - Fresher,Core Engineering,MATLAB/Simulink,Technical,14,0,14,7.0,70.0,6
+Electrical Design Engineer - Fresher,Core Engineering,PLC & SCADA,Technical,18,18,0,18.0,90.0,2
+Electrical Design Engineer - Fresher,Core Engineering,Power Systems,Technical,17,17,0,17.0,85.0,3
+Electrical Design Engineer - Fresher,Core Engineering,Project Coordination,Soft,15,0,0,7.5,75.0,3
+Electrical Design Engineer - Fresher,Core Engineering,Safety Consciousness,Soft,14,0,0,7.0,70.0,4
+Electrical Design Engineer - Fresher,Core Engineering,Technical Documentation,Soft,17,0,0,8.5,85.0,1
+Electrical Design Engineer - Fresher,Core Engineering,Transformers,Technical,13,0,13,6.5,65.0,7
+Electronics Design Engineer - Fresher,Electronics & Embedded,Analog & Digital Electronics,Technical,19,19,0,19.0,95.0,2
+Electronics Design Engineer - Fresher,Electronics & Embedded,Analytical Thinking,Soft,13,0,0,6.5,65.0,3
+Electronics Design Engineer - Fresher,Electronics & Embedded,BOM Management,Technical,13,0,13,6.5,65.0,6
+Electronics Design Engineer - Fresher,Electronics & Embedded,Circuit Simulation (SPICE),Technical,17,17,0,17.0,85.0,3
+Electronics Design Engineer - Fresher,Electronics & Embedded,Collaboration,Soft,15,0,0,7.5,75.0,1
+Electronics Design Engineer - Fresher,Electronics & Embedded,FPGA,Technical,13,0,13,6.5,65.0,6
+Electronics Design Engineer - Fresher,Electronics & Embedded,KiCad / Altium,Technical,17,17,0,17.0,85.0,3
+Electronics Design Engineer - Fresher,Electronics & Embedded,MATLAB,Technical,13,0,13,6.5,65.0,6
+Electronics Design Engineer - Fresher,Electronics & Embedded,Oscilloscope & Multimeter,Technical,20,20,0,20.0,100.0,1
+Electronics Design Engineer - Fresher,Electronics & Embedded,PCB Design,Technical,19,19,0,19.0,95.0,2
+Electronics Design Engineer - Fresher,Electronics & Embedded,Precision,Soft,12,0,0,6.0,60.0,4
+Electronics Design Engineer - Fresher,Electronics & Embedded,Signal Integrity,Technical,17,0,17,8.5,85.0,4
+Electronics Design Engineer - Fresher,Electronics & Embedded,Technical Documentation,Soft,14,0,0,7.0,70.0,2
+Electronics Design Engineer - Fresher,Electronics & Embedded,Verilog / VHDL,Technical,16,0,16,8.0,80.0,5
+Embedded Systems Engineer,Electronics & Embedded,Attention to Detail,Soft,18,0,0,9.0,90.0,1
+Embedded Systems Engineer,Electronics & Embedded,C++,Technical,11,0,11,5.5,55.0,7
+Embedded Systems Engineer,Electronics & Embedded,CAN Bus,Technical,14,0,14,7.0,70.0,4
+Embedded Systems Engineer,Electronics & Embedded,Debugging Tools,Technical,19,19,0,19.0,95.0,1
+Embedded Systems Engineer,Electronics & Embedded,Embedded C,Technical,17,17,0,17.0,85.0,3
+Embedded Systems Engineer,Electronics & Embedded,Embedded Linux,Technical,13,0,13,6.5,65.0,5
+Embedded Systems Engineer,Electronics & Embedded,Git,Technical,12,0,12,6.0,60.0,6
+Embedded Systems Engineer,Electronics & Embedded,Hardware-Software Debugging,Soft,16,0,0,8.0,80.0,3
+Embedded Systems Engineer,Electronics & Embedded,IoT Protocols (MQTT),Technical,11,0,11,5.5,55.0,7
+Embedded Systems Engineer,Electronics & Embedded,Microcontrollers (ARM/STM32),Technical,17,17,0,17.0,85.0,3
+Embedded Systems Engineer,Electronics & Embedded,Problem Solving,Soft,17,0,0,8.5,85.0,2
+Embedded Systems Engineer,Electronics & Embedded,RTOS,Technical,18,18,0,18.0,90.0,2
+Embedded Systems Engineer,Electronics & Embedded,Teamwork,Soft,16,0,0,8.0,80.0,3
+Embedded Systems Engineer,Electronics & Embedded,UART/SPI/I2C,Technical,19,19,0,19.0,95.0,1
+Frontend Developer,Software & Cloud,Attention to Detail,Soft,16,0,0,8.0,80.0,1
+Frontend Developer,Software & Cloud,CSS3,Technical,16,16,0,16.0,80.0,3
+Frontend Developer,Software & Cloud,Git,Technical,15,15,0,15.0,75.0,4
+Frontend Developer,Software & Cloud,HTML5,Technical,16,16,0,16.0,80.0,3
+Frontend Developer,Software & Cloud,JavaScript,Technical,17,17,0,17.0,85.0,2
+Frontend Developer,Software & Cloud,Next.js,Technical,15,0,15,7.5,75.0,6
+Frontend Developer,Software & Cloud,REST APIs,Technical,15,0,15,7.5,75.0,6
+Frontend Developer,Software & Cloud,React,Technical,14,14,0,14.0,70.0,5
+Frontend Developer,Software & Cloud,Redux,Technical,14,0,14,7.0,70.0,7
+Frontend Developer,Software & Cloud,Responsive Design,Technical,14,0,14,7.0,70.0,7
+Frontend Developer,Software & Cloud,Tailwind CSS,Technical,12,0,12,6.0,60.0,8
+Frontend Developer,Software & Cloud,Team Collaboration,Soft,16,0,0,8.0,80.0,1
+Frontend Developer,Software & Cloud,Time Management,Soft,15,0,0,7.5,75.0,2
+Frontend Developer,Software & Cloud,TypeScript,Technical,18,18,0,18.0,90.0,1
+Frontend Developer,Software & Cloud,UI/UX Empathy,Soft,13,0,0,6.5,65.0,3
+Graduate Software Engineer,Software & Cloud,Agile Teamwork,Soft,15,0,0,7.5,75.0,3
+Graduate Software Engineer,Software & Cloud,Agile/Scrum,Technical,15,0,15,7.5,75.0,6
+Graduate Software Engineer,Software & Cloud,C++,Technical,14,0,14,7.0,70.0,7
+Graduate Software Engineer,Software & Cloud,Communication,Soft,17,0,0,8.5,85.0,1
+Graduate Software Engineer,Software & Cloud,Continuous Learning,Soft,16,0,0,8.0,80.0,2
+Graduate Software Engineer,Software & Cloud,Data Structures & Algorithms,Technical,17,17,0,17.0,85.0,2
+Graduate Software Engineer,Software & Cloud,Git,Technical,19,19,0,19.0,95.0,1
+Graduate Software Engineer,Software & Cloud,Java,Technical,17,17,0,17.0,85.0,2
+Graduate Software Engineer,Software & Cloud,Linux,Technical,13,0,13,6.5,65.0,8
+Graduate Software Engineer,Software & Cloud,Object-Oriented Programming,Technical,14,14,0,14.0,70.0,5
+Graduate Software Engineer,Software & Cloud,Problem Solving,Soft,15,0,0,7.5,75.0,3
+Graduate Software Engineer,Software & Cloud,Python,Technical,16,16,0,16.0,80.0,3
+Graduate Software Engineer,Software & Cloud,REST APIs,Technical,15,0,15,7.5,75.0,6
+Graduate Software Engineer,Software & Cloud,SQL,Technical,15,15,0,15.0,75.0,4
+Graduate Software Engineer,Software & Cloud,Unit Testing,Technical,15,0,15,7.5,75.0,6
+Junior Data Scientist,Data & AI,Critical Thinking,Soft,17,0,0,8.5,85.0,1
+Junior Data Scientist,Data & AI,Curiosity,Soft,16,0,0,8.0,80.0,2
+Junior Data Scientist,Data & AI,Feature Engineering,Technical,14,0,14,7.0,70.0,9
+Junior Data Scientist,Data & AI,Git,Technical,15,0,15,7.5,75.0,8
+Junior Data Scientist,Data & AI,Hypothesis Testing,Technical,13,0,13,6.5,65.0,10
+Junior Data Scientist,Data & AI,Machine Learning,Technical,16,16,0,16.0,80.0,2
+Junior Data Scientist,Data & AI,Matplotlib,Technical,16,0,16,8.0,80.0,7
+Junior Data Scientist,Data & AI,NumPy,Technical,13,13,0,13.0,65.0,5
+Junior Data Scientist,Data & AI,Pandas,Technical,14,14,0,14.0,70.0,4
+Junior Data Scientist,Data & AI,Problem Solving,Soft,16,0,0,8.0,80.0,2
+Junior Data Scientist,Data & AI,Python,Technical,16,16,0,16.0,80.0,2
+Junior Data Scientist,Data & AI,SQL,Technical,15,15,0,15.0,75.0,3
+Junior Data Scientist,Data & AI,Scikit-Learn,Technical,15,15,0,15.0,75.0,3
+Junior Data Scientist,Data & AI,Seaborn,Technical,19,0,19,9.5,95.0,6
+Junior Data Scientist,Data & AI,Statistics,Technical,17,17,0,17.0,85.0,1
+Junior Data Scientist,Data & AI,Technical Communication,Soft,15,0,0,7.5,75.0,3
+Mechanical Design Engineer,Core Engineering,3D Printing / Prototyping,Technical,14,0,14,7.0,70.0,5
+Mechanical Design Engineer,Core Engineering,AutoCAD,Technical,17,17,0,17.0,85.0,3
+Mechanical Design Engineer,Core Engineering,CATIA / Creo,Technical,15,0,15,7.5,75.0,4
+Mechanical Design Engineer,Core Engineering,Design Collaboration,Soft,15,0,0,7.5,75.0,2
+Mechanical Design Engineer,Core Engineering,Finite Element Analysis (ANSYS),Technical,19,19,0,19.0,95.0,1
+Mechanical Design Engineer,Core Engineering,GD&T,Technical,19,19,0,19.0,95.0,1
+Mechanical Design Engineer,Core Engineering,MATLAB,Technical,13,0,13,6.5,65.0,6
+Mechanical Design Engineer,Core Engineering,Manufacturing Processes (DFM),Technical,12,0,12,6.0,60.0,7
+Mechanical Design Engineer,Core Engineering,Precision,Soft,16,0,0,8.0,80.0,1
+Mechanical Design Engineer,Core Engineering,Sheet Metal Design,Technical,13,0,13,6.5,65.0,6
+Mechanical Design Engineer,Core Engineering,SolidWorks,Technical,18,18,0,18.0,90.0,2
+Mechanical Design Engineer,Core Engineering,Spatial Visualization,Soft,15,0,0,7.5,75.0,2
+Mechanical Design Engineer,Core Engineering,Strength of Materials,Technical,18,18,0,18.0,90.0,2
+Mechanical Design Engineer,Core Engineering,Technical Documentation,Soft,16,0,0,8.0,80.0,1
+Quality Engineer - Graduate Trainee,Core Engineering,Attention to Detail,Soft,14,0,0,7.0,70.0,2
+Quality Engineer - Graduate Trainee,Core Engineering,CAPA,Technical,13,0,13,6.5,65.0,8
+Quality Engineer - Graduate Trainee,Core Engineering,Cross-Functional Communication,Soft,14,0,0,7.0,70.0,2
+Quality Engineer - Graduate Trainee,Core Engineering,Excel,Technical,16,0,16,8.0,80.0,5
+Quality Engineer - Graduate Trainee,Core Engineering,FMEA,Technical,15,0,15,7.5,75.0,6
+Quality Engineer - Graduate Trainee,Core Engineering,GD&T,Technical,18,18,0,18.0,90.0,3
+Quality Engineer - Graduate Trainee,Core Engineering,Inspection & Metrology,Technical,19,19,0,19.0,95.0,2
+Quality Engineer - Graduate Trainee,Core Engineering,Minitab,Technical,14,0,14,7.0,70.0,7
+Quality Engineer - Graduate Trainee,Core Engineering,Problem Solving,Soft,15,0,0,7.5,75.0,1
+Quality Engineer - Graduate Trainee,Core Engineering,Process Discipline,Soft,13,0,0,6.5,65.0,3
+Quality Engineer - Graduate Trainee,Core Engineering,Quality Management Systems (ISO 9001),Technical,18,18,0,18.0,90.0,3
+Quality Engineer - Graduate Trainee,Core Engineering,Root Cause Analysis (5-Why / Fishbone),Technical,16,16,0,16.0,80.0,4
+Quality Engineer - Graduate Trainee,Core Engineering,Six Sigma / Lean,Technical,15,0,15,7.5,75.0,6
+Quality Engineer - Graduate Trainee,Core Engineering,Statistical Process Control (SPC),Technical,20,20,0,20.0,100.0,1

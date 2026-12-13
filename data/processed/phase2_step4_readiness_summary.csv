@@ -1,0 +1,4 @@
+candidate_name,target_job_title,readiness_score,readiness_tier,delta_vs_batch_avg,largest_skill_deduction,roadmap_steps
+Priya Nair,Backend Developer,90.18,Placement Ready (>=75),+35.95,FastAPI (-2.0 pts),3
+Aarav Sharma,Data Analyst,54.92,High Skill Gap (<55),+0.69,Power BI (-8.33 pts),6
+Rohan Verma,Mechanical Design Engineer,60.53,Moderate Gap (55-74),+6.30,Strength of Materials (-10.0 pts),7

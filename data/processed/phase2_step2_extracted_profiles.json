@@ -1,0 +1,77 @@
+[
+  {
+    "file_name": "sample_strong_backend_dev.docx",
+    "candidate_name": "Priya Nair",
+    "degree_branch": "B.E. in Information Science",
+    "institution": "BMS College of Engineering",
+    "cgpa": 8.45,
+    "projects": [
+      "Distributed URL shortener and rate limiter handling 12,000+ requests/sec with Redis",
+      "Optimized PostgreSQL indexing across 2M+ records, reducing query latency by 52%"
+    ],
+    "certifications": [],
+    "technical_skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "Linux",
+      "PostgreSQL",
+      "Python",
+      "REST APIs",
+      "Redis",
+      "SQL",
+      "Spring Boot"
+    ],
+    "soft_skills": [],
+    "extraction_pipeline": "spaCy + RapidFuzz + Gemini (gemini-3.8-flash)"
+  },
+  {
+    "file_name": "sample_strong_data_analyst.pdf",
+    "candidate_name": "Aarav Sharma",
+    "degree_branch": "B.Tech in Computer Science & Engineering",
+    "institution": "RV College of Engineering",
+    "cgpa": 8.72,
+    "projects": [
+      "Predictive Equipment Failure Engine"
+    ],
+    "certifications": [],
+    "technical_skills": [
+      "AWS",
+      "C++",
+      "Docker",
+      "ETL",
+      "Git",
+      "Machine Learning",
+      "Pandas",
+      "PyTorch",
+      "Python",
+      "REST APIs",
+      "SQL",
+      "Scikit-Learn"
+    ],
+    "soft_skills": [],
+    "extraction_pipeline": "spaCy + RapidFuzz + Gemini (gemini-3.8-flash)"
+  },
+  {
+    "file_name": "sample_weak_mechanical.pdf",
+    "candidate_name": "Rohan Verma",
+    "degree_branch": "B.E. Mechanical Enginering",
+    "institution": "Not Specified",
+    "cgpa": 7.1,
+    "projects": [
+      "Thermal Heat Exchanger Study"
+    ],
+    "certifications": [],
+    "technical_skills": [
+      "AutoCAD",
+      "CAD Modeling",
+      "GD&T",
+      "MATLAB",
+      "SolidWorks"
+    ],
+    "soft_skills": [
+      "Report Writing"
+    ],
+    "extraction_pipeline": "spaCy + RapidFuzz + Gemini (gemini-3.8-flash)"
+  }
+]

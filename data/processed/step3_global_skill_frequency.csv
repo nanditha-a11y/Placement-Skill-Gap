@@ -1,0 +1,177 @@
+skill,skill_type,total_jd_mentions,roles_requiring,must_have_mentions,weighted_demand_score,overall_jd_pct
+Python,Technical,128,8,85,106.5,40.0
+Git,Technical,111,7,84,97.5,34.69
+SQL,Technical,61,4,61,61.0,19.06
+Problem Solving,Soft,92,6,0,46.0,28.75
+Linux,Technical,49,3,36,42.5,15.31
+Attention to Detail,Soft,79,5,0,39.5,24.69
+MATLAB,Technical,59,4,18,38.5,18.44
+GD&T,Technical,37,2,37,37.0,11.56
+AutoCAD,Technical,35,2,35,35.0,10.94
+Java,Technical,35,2,35,35.0,10.94
+Analytical Thinking,Soft,68,5,0,34.0,21.25
+Statistics,Technical,34,2,34,34.0,10.62
+Excel,Technical,48,3,18,33.0,15.0
+Machine Learning,Technical,33,2,33,33.0,10.31
+Docker,Technical,44,3,14,29.0,13.75
+REST APIs,Technical,43,3,13,28.0,13.44
+Technical Documentation,Soft,47,3,0,23.5,14.69
+PostgreSQL,Technical,29,2,18,23.5,9.06
+Pandas,Technical,28,2,14,21.0,8.75
+AutoCAD Electrical,Technical,20,1,20,20.0,6.25
+Biomedical Signal Processing,Technical,20,1,20,20.0,6.25
+Oscilloscope & Multimeter,Technical,20,1,20,20.0,6.25
+Statistical Process Control (SPC),Technical,20,1,20,20.0,6.25
+Vulnerability Assessment,Technical,20,1,20,20.0,6.25
+Analog & Digital Electronics,Technical,19,1,19,19.0,5.94
+Construction Site Supervision,Technical,19,1,19,19.0,5.94
+Debugging Tools,Technical,19,1,19,19.0,5.94
+Equipment Calibration,Technical,19,1,19,19.0,5.94
+Finite Element Analysis (ANSYS),Technical,19,1,19,19.0,5.94
+Incident Response,Technical,19,1,19,19.0,5.94
+Inspection & Metrology,Technical,19,1,19,19.0,5.94
+Mass & Energy Balance,Technical,19,1,19,19.0,5.94
+PCB Design,Technical,19,1,19,19.0,5.94
+PyTorch,Technical,19,1,19,19.0,5.94
+Thermodynamics,Technical,19,1,19,19.0,5.94
+UART/SPI/I2C,Technical,19,1,19,19.0,5.94
+Circuit Protection & Switchgear,Technical,18,1,18,18.0,5.62
+Concrete & Material Testing,Technical,18,1,18,18.0,5.62
+ISO 13485 / Regulatory Compliance,Technical,18,1,18,18.0,5.62
+Medical Instrumentation,Technical,18,1,18,18.0,5.62
+P&ID Interpretation,Technical,18,1,18,18.0,5.62
+PLC & SCADA,Technical,18,1,18,18.0,5.62
+Power BI,Technical,18,1,18,18.0,5.62
+Quality Management Systems (ISO 9001),Technical,18,1,18,18.0,5.62
+RTOS,Technical,18,1,18,18.0,5.62
+SolidWorks,Technical,18,1,18,18.0,5.62
+Strength of Materials,Technical,18,1,18,18.0,5.62
+TypeScript,Technical,18,1,18,18.0,5.62
+Circuit Simulation (SPICE),Technical,17,1,17,17.0,5.31
+Data Cleaning,Technical,17,1,17,17.0,5.31
+Data Structures & Algorithms,Technical,17,1,17,17.0,5.31
+Deep Learning,Technical,17,1,17,17.0,5.31
+Embedded C,Technical,17,1,17,17.0,5.31
+JavaScript,Technical,17,1,17,17.0,5.31
+KiCad / Altium,Technical,17,1,17,17.0,5.31
+Microcontrollers (ARM/STM32),Technical,17,1,17,17.0,5.31
+Power Systems,Technical,17,1,17,17.0,5.31
+Structural Analysis,Technical,17,1,17,17.0,5.31
+Teamwork,Soft,33,2,0,16.5,10.31
+AWS,Technical,16,1,16,16.0,5.0
+Bash Scripting,Technical,16,1,16,16.0,5.0
+CSS3,Technical,16,1,16,16.0,5.0
+HTML5,Technical,16,1,16,16.0,5.0
+Process Safety (HAZOP),Technical,16,1,16,16.0,5.0
+Process Simulation (Aspen HYSYS),Technical,16,1,16,16.0,5.0
+Quantity Surveying & Estimation,Technical,16,1,16,16.0,5.0
+Root Cause Analysis (5-Why / Fishbone),Technical,16,1,16,16.0,5.0
+FastAPI,Technical,30,2,0,15.0,9.38
+Team Collaboration,Soft,30,2,0,15.0,9.38
+Electrical Load Calculation,Technical,15,1,15,15.0,4.69
+NLP,Technical,15,1,15,15.0,4.69
+Network Security,Technical,15,1,15,15.0,4.69
+Scikit-Learn,Technical,15,1,15,15.0,4.69
+TCP/IP,Technical,15,1,15,15.0,4.69
+Collaboration,Soft,29,2,0,14.5,9.06
+Documentation,Soft,29,2,0,14.5,9.06
+Time Management,Soft,29,2,0,14.5,9.06
+Precision,Soft,28,2,0,14.0,8.75
+Networking Fundamentals,Technical,14,1,14,14.0,4.38
+Object-Oriented Programming,Technical,14,1,14,14.0,4.38
+React,Technical,14,1,14,14.0,4.38
+NumPy,Technical,13,1,13,13.0,4.06
+C++,Technical,25,2,0,12.5,7.81
+SIEM,Technical,12,1,12,12.0,3.75
+Revit BIM,Technical,19,1,0,9.5,5.94
+Seaborn,Technical,19,1,0,9.5,5.94
+Ethical Integrity,Soft,18,1,0,9.0,5.62
+Heat Exchanger Design,Technical,18,1,0,9.0,5.62
+Safety Compliance,Soft,18,1,0,9.0,5.62
+Vendor Coordination,Soft,18,1,0,9.0,5.62
+Wireshark,Technical,18,1,0,9.0,5.62
+Communication,Soft,17,1,0,8.5,5.31
+Critical Thinking,Soft,17,1,0,8.5,5.31
+MS Project,Technical,17,1,0,8.5,5.31
+STAAD.Pro,Technical,17,1,0,8.5,5.31
+Signal Integrity,Technical,17,1,0,8.5,5.31
+Stakeholder Communication,Soft,17,1,0,8.5,5.31
+Terraform,Technical,17,1,0,8.5,5.31
+Analytical Problem Solving,Soft,16,1,0,8.0,5.0
+Clinical Trials Support,Technical,16,1,0,8.0,5.0
+Continuous Learning,Soft,16,1,0,8.0,5.0
+Curiosity,Soft,16,1,0,8.0,5.0
+Data Storytelling,Soft,16,1,0,8.0,5.0
+ETL,Technical,16,1,0,8.0,5.0
+Empathy & Patient Safety,Soft,16,1,0,8.0,5.0
+Hardware-Software Debugging,Soft,16,1,0,8.0,5.0
+IS Codes,Technical,16,1,0,8.0,5.0
+Matplotlib,Technical,16,1,0,8.0,5.0
+Nmap,Technical,16,1,0,8.0,5.0
+Report Writing,Soft,16,1,0,8.0,5.0
+Verilog / VHDL,Technical,16,1,0,8.0,5.0
+Adaptability,Soft,15,1,0,7.5,4.69
+Agile Teamwork,Soft,15,1,0,7.5,4.69
+Agile/Scrum,Technical,15,1,0,7.5,4.69
+Biomechanics,Technical,15,1,0,7.5,4.69
+CATIA / Creo,Technical,15,1,0,7.5,4.69
+Cross-Disciplinary Communication,Soft,15,1,0,7.5,4.69
+Cross-Team Collaboration,Soft,15,1,0,7.5,4.69
+Design Collaboration,Soft,15,1,0,7.5,4.69
+FMEA,Technical,15,1,0,7.5,4.69
+IEC/NEC Standards,Technical,15,1,0,7.5,4.69
+Next.js,Technical,15,1,0,7.5,4.69
+Node.js,Technical,15,1,0,7.5,4.69
+Ownership,Soft,15,1,0,7.5,4.69
+Project Coordination,Soft,15,1,0,7.5,4.69
+Safety First Mindset,Soft,15,1,0,7.5,4.69
+Site Leadership,Soft,15,1,0,7.5,4.69
+Six Sigma,Technical,15,1,0,7.5,4.69
+Six Sigma / Lean,Technical,15,1,0,7.5,4.69
+Spatial Visualization,Soft,15,1,0,7.5,4.69
+Tableau,Technical,15,1,0,7.5,4.69
+Technical Communication,Soft,15,1,0,7.5,4.69
+TensorFlow,Technical,15,1,0,7.5,4.69
+Unit Testing,Technical,15,1,0,7.5,4.69
+3D Printing / Prototyping,Technical,14,1,0,7.0,4.38
+CAD Modeling,Technical,14,1,0,7.0,4.38
+CAN Bus,Technical,14,1,0,7.0,4.38
+Cross-Functional Communication,Soft,14,1,0,7.0,4.38
+Feature Engineering,Technical,14,1,0,7.0,4.38
+Firewalls,Technical,14,1,0,7.0,4.38
+Incident Response Calmness,Soft,14,1,0,7.0,4.38
+MATLAB/Simulink,Technical,14,1,0,7.0,4.38
+Microsoft Azure,Technical,14,1,0,7.0,4.38
+Minitab,Technical,14,1,0,7.0,4.38
+Redis,Technical,14,1,0,7.0,4.38
+Redux,Technical,14,1,0,7.0,4.38
+Responsive Design,Technical,14,1,0,7.0,4.38
+Safety Consciousness,Soft,14,1,0,7.0,4.38
+Spring Boot,Technical,14,1,0,7.0,4.38
+Surveying (Total Station),Technical,14,1,0,7.0,4.38
+System Thinking,Soft,14,1,0,7.0,4.38
+Vector Databases,Technical,14,1,0,7.0,4.38
+Vigilance,Soft,14,1,0,7.0,4.38
+A/B Testing,Technical,13,1,0,6.5,4.06
+BOM Management,Technical,13,1,0,6.5,4.06
+CAPA,Technical,13,1,0,6.5,4.06
+Embedded Linux,Technical,13,1,0,6.5,4.06
+FPGA,Technical,13,1,0,6.5,4.06
+Fluid Mechanics,Technical,13,1,0,6.5,4.06
+Hugging Face Transformers,Technical,13,1,0,6.5,4.06
+Hypothesis Testing,Technical,13,1,0,6.5,4.06
+OWASP Top 10,Technical,13,1,0,6.5,4.06
+Process Discipline,Soft,13,1,0,6.5,4.06
+Sheet Metal Design,Technical,13,1,0,6.5,4.06
+Technical Reporting,Soft,13,1,0,6.5,4.06
+Transformers,Technical,13,1,0,6.5,4.06
+UI/UX Empathy,Soft,13,1,0,6.5,4.06
+CI/CD Pipelines,Technical,12,1,0,6.0,3.75
+Control Panels,Technical,12,1,0,6.0,3.75
+ETAP,Technical,12,1,0,6.0,3.75
+Kubernetes,Technical,12,1,0,6.0,3.75
+LabVIEW,Technical,12,1,0,6.0,3.75
+Manufacturing Processes (DFM),Technical,12,1,0,6.0,3.75
+Research Mindset,Soft,12,1,0,6.0,3.75
+Tailwind CSS,Technical,12,1,0,6.0,3.75
+IoT Protocols (MQTT),Technical,11,1,0,5.5,3.44
