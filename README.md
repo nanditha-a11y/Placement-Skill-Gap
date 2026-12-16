@@ -22,7 +22,7 @@ An end-to-end data analytics, NLP, and full-stack AI platform that evaluates eng
  
 | Domain Cluster & Market Skill Demand | Campus Readiness Distribution |
 | :---: | :---: |
-| ![Market Demand Chart](outputs/charts/chart1_skill_demand_overview.png) | ![Cohort Readiness Chart](outputs/charts/chart2_readiness_distribution.png) |
+| ![Market Demand Chart](outputs/charts/chart1_pca_clusters_and_validation.png) | ![Cohort Readiness Chart](outputs/charts/chart3_student_readiness_and_gaps.png) |
  
 > **Tip for GitHub:** Save your browser screenshots into `docs/screenshots/` using the filenames above (`readiness-dashboard.png`, `ai-career-coach.png`, `suggested-roadmap.png`, and `resume-audit-panel.png`) so they render automatically in your repository.
  
