@@ -1,3 +1,4 @@
+import os
 ﻿import os
 import json
 import numpy as np
@@ -24,7 +25,7 @@ class ExplainableReadinessEngine:
             if "readiness_score" in df_bench.columns:
                 self.batch_mean = round(float(df_bench["readiness_score"].mean()), 2)
 
-        self.model = SentenceTransformer(model_name)
+        self.model = (None if os.environ.get("RENDER") else SentenceTransformer)(model_name)
 
     def _compute_project_relevance(self, profile: dict, match_res: dict) -> dict:
         projects = profile.get("projects", [])

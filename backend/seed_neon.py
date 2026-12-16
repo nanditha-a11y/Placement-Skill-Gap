@@ -1,4 +1,5 @@
 import os
+import os
 import pandas as pd
 import psycopg
 from pgvector.psycopg import register_vector
@@ -8,7 +9,7 @@ from sentence_transformers import SentenceTransformer
 load_dotenv(override=True)
 
 DATABASE_URL = os.environ["DATABASE_URL"]
-model = SentenceTransformer("BAAI/bge-base-en-v1.5")
+model = (None if os.environ.get("RENDER") else SentenceTransformer)("BAAI/bge-base-en-v1.5")
 
 
 def seed_all():

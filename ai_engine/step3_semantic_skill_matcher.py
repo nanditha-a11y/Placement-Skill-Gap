@@ -14,7 +14,7 @@ class SemanticSkillGapMatcher:
         self.model_name = model_name
         self.hf_token = os.environ.get("HF_TOKEN", "").strip()
         self.model = None
-        if not self.hf_token:
+        if not self.hf_token and not os.environ.get("RENDER"):
             from sentence_transformers import SentenceTransformer
             print(f"Loading local embedding model: {model_name} ...")
             self.model = SentenceTransformer(model_name)
