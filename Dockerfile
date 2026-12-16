@@ -1,6 +1,5 @@
 ﻿FROM python:3.11-slim
 
-# Install Tesseract OCR and system build tools
 RUN apt-get update && apt-get install -y --no-install-recommends \
     tesseract-ocr \
     libtesseract-dev \
@@ -9,12 +8,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 WORKDIR /app
 
-# Install Python dependencies and spaCy English model
+# Install lightweight CPU-only PyTorch first to avoid 2.5 GB CUDA downloads on Render
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt \
     && python -m spacy download en_core_web_sm
 
-# Copy project code and datasets
 COPY analytics/ ./analytics/
 COPY ai_engine/ ./ai_engine/
 COPY backend/ ./backend/
